@@ -1,0 +1,40 @@
+REGIOTELETEKST — AUTOMATISCHE VERSIE
+
+Bestanden:
+- app.py: Python-server die RSS-feeds ophaalt en maximaal elke 15 minuten cachet.
+- index.html: Teletekst-website die de nieuwsweergave elke minuut ververst.
+- requirements.txt: er zijn geen externe Python-pakketten nodig.
+
+Lokaal testen:
+1. Installeer Python 3.9 of nieuwer.
+2. Pak het ZIP-bestand uit.
+3. Open een terminal in deze map.
+4. Start: python app.py
+5. Open: http://localhost:8000
+
+Online zetten via Render:
+1. Maak een GitHub-account en een nieuwe lege repository.
+2. Pak dit ZIP-bestand uit op je computer.
+3. Upload app.py, index.html, requirements.txt en LEESMIJ.txt naar de repository.
+4. Maak op Render een nieuwe Web Service en koppel je GitHub-repository.
+5. Kies Python 3.
+6. Build Command: pip install -r requirements.txt
+7. Start Command: python app.py
+8. Kies Free om eerst te testen en klik Deploy Web Service.
+
+Automatische updates:
+- Server controleert de feeds maximaal iedere 15 minuten.
+- Browser vraagt elke minuut de nieuwste gecachte berichten op.
+- De knop VERVERSEN vraagt direct een nieuwe feedcontrole aan.
+
+Gekoppelde feeds:
+- NH Nieuws algemene RSS-feed, gefilterd op plaatsnamen in Amstelland.
+- RSS-feed van de Gemeenteraad Nieuwkoop.
+
+Nog niet volledig:
+- Er is nog geen aparte automatische feed voor alle plaatsen in het Groene Hart.
+- NH Nieuws is een algemene feed; plaatsnaamfiltering kan berichten missen.
+- Streek44 en Groene Hart Koerier staan als bronlinks vermeld, maar zijn nog niet automatisch aangesloten.
+- De inhoud en beschikbaarheid worden bepaald door de uitgevers.
+
+Let op: Render Free kan na 15 minuten zonder bezoekers in slaapstand gaan. De eerste bezoeker kan dan ongeveer een minuut moeten wachten. Zie de actuele beperkingen op https://render.com/docs/free.
