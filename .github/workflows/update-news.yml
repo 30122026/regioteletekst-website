@@ -35,5 +35,5 @@ jobs:
           password: ${{ secrets.STRATO_FTP_PASSWORD }}
           port: 22
           local_path: './deploy/*'
-          remote_path: '/public/Tekst/'
+          remote_path: '/Tekst/'
           sftp_only: true
