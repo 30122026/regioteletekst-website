@@ -22,17 +22,12 @@ jobs:
           git add data/news.json
           git diff --cached --quiet || git commit -m 'Automatische nieuwsupdate'
           git push
-      - name: Publiceer website naar STRATO via FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      - name: Publiceer website naar STRATO via SSH
+        uses: appleboy/scp-action@v0.1.7
         with:
-          server: ${{ secrets.STRATO_FTP_SERVER }}
+          host: ${{ secrets.STRATO_FTP_SERVER }}
           username: ${{ secrets.STRATO_FTP_USERNAME }}
           password: ${{ secrets.STRATO_FTP_PASSWORD }}
-          server-dir: /public/Tekst/
-          local-dir: ./
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/.github/**
-            **/LEESMIJ.txt
-            **/update_news.py
+          port: 22
+          source: "index.html,data/news.json"
+          target: "/public/Tekst/"
