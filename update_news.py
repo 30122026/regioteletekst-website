@@ -71,7 +71,7 @@ def fetch(feed):
         date = parse_date(text_in(node, ["pubdate", "published", "updated", "date"]))
         if not title or not link.startswith(("http://", "https://")):
             continue
-        if feed["region"] in ("Amstelland", "Groene Hart"):
+        if feed["region"] in ("Amstelland", "Groene Hart") and feed["name"] != "Gemeenteraad Nieuwkoop":
             haystack = (title + " " + description).lower()
             if not any(word in haystack for word in PLACE_WORDS[feed["region"]]):
                 continue
