@@ -8,7 +8,7 @@ import json, re, html
 FEEDS = [
     {"name": "NH Nieuws", "url": "https://rss.nhnieuws.nl/rss", "region": "Amstelland"},
     {"name": "Rick FM", "url": "https://www.rickfm.nl/rss", "region": "Amstelland"},
-    {"name": "Gemeenteraad Nieuwkoop", "url": "https://www.raadnieuwkoop.nl/rss/content-list?sort_by=published_at&sort_order=DESC&tags%5B%5D=16&type%5B%5D=news", "region": "Nieuwkoop"},
+    {"name": "Gemeenteraad Nieuwkoop", "url": "https://www.raadnieuwkoop.nl/rss/content-list?sort_by=published_at&sort_order=DESC&tags%5B%5D=16&type%5B%5D=news", "region": "Groene Hart"},
     {"name": "Studio Alphen", "url": "https://www.studioalphen.nl/rss/", "region": "Groene Hart"},
     {"name": "Groene Hart Koerier", "url": "https://www.groenehartkoerier.nl/feed/", "region": "Groene Hart"},
     {"name": "RTV Midden Holland", "url": "https://rtvmiddenholland.nl/feed/", "region": "Groene Hart"},
@@ -27,7 +27,7 @@ POLICE_FEEDS = [
 
 PLACE_WORDS = {
     "Amstelland": ["aalsmeer", "uithoorn", "de kwakel"],
-    "Groene Hart": ["alphen aan den rijn", "alphen", "kaag en braassem", "roelofarendsveen", "leimuiden", "oude wetering", "nieuwe wetering", "woubrugge", "hoogmade", "rijnsaterwoude", "kaag", "rijpwetering", "oud ade", "bodegraven", "reeuwijk", "gouda", "waddinxveen", "woerden", "boskoop", "hazerswoude", "benthuizen", "koudekerk aan den rijn"],
+    "Groene Hart": ["nieuwkoop", "ter aar", "noorden", "alphen aan den rijn", "alphen", "kaag en braassem", "roelofarendsveen", "leimuiden", "oude wetering", "nieuwe wetering", "woubrugge", "hoogmade", "rijnsaterwoude", "kaag", "rijpwetering", "oud ade", "bodegraven", "reeuwijk", "gouda", "waddinxveen", "woerden", "boskoop", "hazerswoude", "benthuizen", "koudekerk aan den rijn"],
 }
 
 def clean(value):
