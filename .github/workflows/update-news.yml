@@ -27,6 +27,7 @@ jobs:
           mkdir -p deploy/data
           cp index.html deploy/
           cp p2000.html deploy/
+          cp politie.html deploy/
           cp weer.html deploy/
           cp favicon.svg deploy/
           cp data/news.json deploy/data/
