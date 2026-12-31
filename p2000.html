@@ -14,7 +14,7 @@
 <p class="small">Bron: <a href="https://p2000.network/" target="_blank" rel="noopener">P2000.network</a> · Automatisch bijgewerkt bij openen en iedere minuut.</p>
 </main><div class="foot"><span>103 P2000 REGIO</span><span><a class="back" href="index.html">TERUG NAAR HOOFDPAGINA</a></span></div><div class="contact"><b>CONTACT</b><br>Vragen, opmerkingen of tips? Mail ons gerust.<br><a href="mailto:vandrielstraat@proton.me">vandrielstraat@proton.me</a></div></div>
 <script>
-document.getElementById("headerDate").textContent=new Date().toLocaleDateString("nl-NL",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+document.getElementById("headerDate").textContent=new Date().toLocaleDateString("nl-NL",{day:"2-digit",month:"2-digit",year:"numeric"});
 const cities=["Uithoorn","Aalsmeer","Mijdrecht","Nieuwkoop","Alphen aan den Rijn","Weteringbrug","Ter Aar","Noorden","Leimuiden","Rijnsaterwoude","Kaag","Roelofarendsveen","Rijpwetering","Oud Ade","Oude Wetering","Nieuwe Wetering","Woubrugge","Hoogmade"];
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function pick(o,keys){for(const k of keys){if(o&&o[k]!=null&&o[k]!=="")return o[k]}return ""}
