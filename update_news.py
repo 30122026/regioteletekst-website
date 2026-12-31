@@ -8,9 +8,11 @@ import json, re, html
 FEEDS = [
     {"name": "NH Nieuws", "url": "https://rss.nhnieuws.nl/rss", "region": "Amstelland"},
     {"name": "Gemeenteraad Nieuwkoop", "url": "https://www.raadnieuwkoop.nl/rss/content-list?sort_by=published_at&sort_order=DESC&tags%5B%5D=16&type%5B%5D=news", "region": "Nieuwkoop"},
+    {"name": "Studio Alphen", "url": "https://www.studioalphen.nl/rss/", "region": "Groene Hart"},
 ]
 PLACE_WORDS = {
     "Amstelland": ["amstelveen", "uithoorn", "aalsmeer", "ouder-amstel", "amstelland", "de kwakel", "schiphol", "amsterdam", "amstel"],
+    "Groene Hart": ["alphen aan den rijn", "alphen", "kaag en braassem", "roelofarendsveen", "leimuiden", "oude wetering", "nieuwe wetering", "woubrugge", "hoogmade", "rijnsaterwoude", "kaag", "rijpwetering", "oud ade"],
 }
 
 def clean(value):
@@ -54,9 +56,9 @@ def fetch(feed):
         date = parse_date(text_in(node, ["pubdate", "published", "updated", "date"]))
         if not title or not link.startswith(("http://", "https://")):
             continue
-        if feed["region"] == "Amstelland":
+        if feed["region"] in ("Amstelland", "Groene Hart"):
             haystack = (title + " " + description).lower()
-            if not any(word in haystack for word in PLACE_WORDS["Amstelland"]):
+            if not any(word in haystack for word in PLACE_WORDS[feed["region"]]):
                 continue
         results.append({
             "title": title,
