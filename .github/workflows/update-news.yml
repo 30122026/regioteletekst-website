@@ -26,6 +26,7 @@ jobs:
         run: |
           mkdir -p deploy/data
           cp index.html deploy/
+          cp p2000.html deploy/
           cp data/news.json deploy/data/
       - name: Publiceer website naar STRATO via SFTP
         uses: wlixcc/SFTP-Deploy-Action@v1.2.5
