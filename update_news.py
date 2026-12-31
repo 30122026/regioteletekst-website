@@ -1,0 +1,100 @@
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+import json, re, html
+
+FEEDS = [
+    {"name": "NH Nieuws", "url": "https://rss.nhnieuws.nl/rss", "region": "Amstelland"},
+    {"name": "Gemeenteraad Nieuwkoop", "url": "https://www.raadnieuwkoop.nl/rss/content-list?sort_by=published_at&sort_order=DESC&tags%5B%5D=16&type%5B%5D=news", "region": "Nieuwkoop"},
+]
+PLACE_WORDS = {
+    "Amstelland": ["amstelveen", "uithoorn", "aalsmeer", "ouder-amstel", "amstelland", "de kwakel", "schiphol", "amsterdam", "amstel"],
+}
+
+def clean(value):
+    value = re.sub(r"<[^>]+>", " ", value or "")
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
+
+def text_in(node, names):
+    for item in node.iter():
+        if item.tag.split("}")[-1].lower() in names and item.text:
+            return item.text.strip()
+    return ""
+
+def parse_date(value):
+    try:
+        dt = parsedate_to_datetime(value)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.isoformat()
+    except Exception:
+        try:
+            return datetime.fromisoformat(value.replace("Z", "+00:00")).isoformat()
+        except Exception:
+            return ""
+
+def fetch(feed):
+    request = Request(feed["url"], headers={"User-Agent": "RegioTeletekst RSS reader"})
+    with urlopen(request, timeout=25) as response:
+        root = ET.fromstring(response.read(2_500_000))
+    results = []
+    for node in root.iter():
+        if node.tag.split("}")[-1].lower() not in ("item", "entry"):
+            continue
+        title = clean(text_in(node, ["title"]))
+        link = text_in(node, ["link"])
+        if not link:
+            for child in node:
+                if child.tag.split("}")[-1].lower() == "link":
+                    link = child.attrib.get("href", "")
+                    break
+        description = clean(text_in(node, ["description", "summary", "content"]))
+        date = parse_date(text_in(node, ["pubdate", "published", "updated", "date"]))
+        if not title or not link.startswith(("http://", "https://")):
+            continue
+        if feed["region"] == "Amstelland":
+            haystack = (title + " " + description).lower()
+            if not any(word in haystack for word in PLACE_WORDS["Amstelland"]):
+                continue
+        results.append({
+            "title": title,
+            "description": description[:300],
+            "link": link,
+            "date": date,
+            "source": feed["name"],
+            "region": feed["region"],
+        })
+    return results
+
+def main():
+    items, errors = [], []
+    for feed in FEEDS:
+        try:
+            items.extend(fetch(feed))
+        except Exception as exc:
+            errors.append(f'{feed["name"]}: {type(exc).__name__}')
+    def timestamp(item):
+        try:
+            return datetime.fromisoformat(item["date"].replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0
+    items.sort(key=timestamp, reverse=True)
+    unique, seen = [], set()
+    for item in items:
+        if item["link"] not in seen:
+            seen.add(item["link"])
+            unique.append(item)
+    payload = {
+        "updated": datetime.now(timezone.utc).isoformat(),
+        "items": unique[:80],
+        "errors": errors,
+    }
+    output = Path("data/news.json")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f'Opgeslagen: {len(payload["items"])} berichten; bronfouten: {len(errors)}')
+
+if __name__ == "__main__":
+    main()
