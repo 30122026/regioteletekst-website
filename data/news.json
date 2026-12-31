@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:23:23.835041+00:00",
+  "updated": "2026-12-31T21:29:03.864296+00:00",
   "items": [
     {
       "title": "Laptop dicht en de kroeg in: Aalsmeerders vieren traditioneel laatste werkdag aan de bar",
@@ -61,7 +61,7 @@
   "police_items": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: URLError"
+    "RTV Midden Holland: ParseError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError",
