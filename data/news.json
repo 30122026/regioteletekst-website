@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:52:02.034131+00:00",
+  "updated": "2026-12-31T20:13:56.679855+00:00",
   "items": [
     {
       "title": "Laptop dicht en de kroeg in: Aalsmeerders vieren traditioneel laatste werkdag aan de bar",
@@ -82,8 +82,20 @@
       "region": "Nieuwkoop"
     }
   ],
+  "police_items": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
     "RTV Midden Holland: ParseError"
+  ],
+  "police_errors": [
+    "Aalsmeer: HTTPError",
+    "Uithoorn: HTTPError",
+    "De Ronde Venen: HTTPError",
+    "Alphen aan den Rijn: HTTPError",
+    "Kaag en Braassem: HTTPError",
+    "Nieuwkoop: HTTPError",
+    "Bodegraven-Reeuwijk: HTTPError",
+    "Gouda: HTTPError",
+    "Woerden: HTTPError"
   ]
 }
