@@ -13,6 +13,18 @@ FEEDS = [
     {"name": "Groene Hart Koerier", "url": "https://www.groenehartkoerier.nl/feed/", "region": "Groene Hart"},
     {"name": "RTV Midden Holland", "url": "https://rtvmiddenholland.nl/feed/", "region": "Groene Hart"},
 ]
+POLICE_FEEDS = [
+    {"name": "Aalsmeer", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/aalsmeer.xml", "region": "Politie 112"},
+    {"name": "Uithoorn", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/uithoorn.xml", "region": "Politie 112"},
+    {"name": "De Ronde Venen", "url": "https://rss.politie.nl/rss/ab/gemeenten/utrecht/de-ronde-venen.xml", "region": "Politie 112"},
+    {"name": "Alphen aan den Rijn", "url": "https://rss.politie.nl/rss/ab/gemeenten/zuid-holland/alphen-aan-den-rijn.xml", "region": "Politie 112"},
+    {"name": "Kaag en Braassem", "url": "https://rss.politie.nl/rss/ab/gemeenten/zuid-holland/kaag-en-braassem.xml", "region": "Politie 112"},
+    {"name": "Nieuwkoop", "url": "https://rss.politie.nl/rss/ab/gemeenten/zuid-holland/nieuwkoop.xml", "region": "Politie 112"},
+    {"name": "Bodegraven-Reeuwijk", "url": "https://rss.politie.nl/rss/ab/gemeenten/zuid-holland/bodegraven-reeuwijk.xml", "region": "Politie 112"},
+    {"name": "Gouda", "url": "https://rss.politie.nl/rss/ab/gemeenten/zuid-holland/gouda.xml", "region": "Politie 112"},
+    {"name": "Woerden", "url": "https://rss.politie.nl/rss/ab/gemeenten/utrecht/woerden.xml", "region": "Politie 112"},
+]
+
 PLACE_WORDS = {
     "Amstelland": ["aalsmeer", "uithoorn", "de kwakel"],
     "Groene Hart": ["alphen aan den rijn", "alphen", "kaag en braassem", "roelofarendsveen", "leimuiden", "oude wetering", "nieuwe wetering", "woubrugge", "hoogmade", "rijnsaterwoude", "kaag", "rijpwetering", "oud ade", "bodegraven", "reeuwijk", "gouda", "waddinxveen", "woerden", "boskoop", "hazerswoude", "benthuizen", "koudekerk aan den rijn"],
@@ -80,6 +92,12 @@ def main():
             items.extend(fetch(feed))
         except Exception as exc:
             errors.append(f'{feed["name"]}: {type(exc).__name__}')
+    police_items, police_errors = [], []
+    for feed in POLICE_FEEDS:
+        try:
+            police_items.extend(fetch(feed))
+        except Exception as exc:
+            police_errors.append(f'{feed["name"]}: {type(exc).__name__}')
     def timestamp(item):
         try:
             return datetime.fromisoformat(item["date"].replace("Z", "+00:00")).timestamp()
@@ -98,10 +116,17 @@ def main():
         if item["link"] not in seen:
             seen.add(item["link"])
             unique.append(item)
+    police_unique, police_seen = [], set()
+    for item in sorted(police_items, key=timestamp, reverse=True):
+        if item["link"] not in police_seen:
+            police_seen.add(item["link"])
+            police_unique.append(item)
     payload = {
         "updated": datetime.now(timezone.utc).isoformat(),
         "items": unique[:80],
+        "police_items": police_unique[:100],
         "errors": errors,
+        "police_errors": police_errors,
     }
     output = Path("data/news.json")
     output.parent.mkdir(parents=True, exist_ok=True)
