@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:59:54.442859+00:00",
+  "updated": "2027-01-01T23:26:23.238896+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -178,7 +178,7 @@
       "region": "Groene Hart"
     },
     {
-      "title": "Van het gas af: wat betekent dat voor je portemonnee? Gisteren 'We waren verwend met goedkoop gas van eigen bodem', zegt TNO-deskundige Marijke Menkveld. Maar die tijd ligt ver achter ons. 'We zijn nu afhankelijk van gas uit het buitenland.' En dat kan flink wat uitmaken voor de portemonnee van mensen. Hoe zit dat?",
+      "title": "Van het gas af: wat betekent dat voor je portemonnee? 31/12/2026 'We waren verwend met goedkoop gas van eigen bodem', zegt TNO-deskundige Marijke Menkveld. Maar die tijd ligt ver achter ons. 'We zijn nu afhankelijk van gas uit het buitenland.' En dat kan flink wat uitmaken voor de portemonnee van mensen. Hoe zit dat?",
       "description": "",
       "link": "https://studionieuwkoop.nl/nieuws/van-het-gas-af-wat-betekent-dat-voor-je-portemonnee/",
       "date": "",
@@ -429,6 +429,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop",
+      "description": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop — A2 Azalealaan BOSKP Directe inzet 16162",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-azalealaan-boskoop-dovfv6",
+      "date": "2027-01-01T23:20:03+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen",
       "description": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen — A1 13175 Laan van de Helende Meesters 1186 Amstelveen 391",
@@ -1322,14 +1330,6 @@
       "description": "Spoedrit ambulance · Prins Bernhardlaan, Alphen aan den Rijn — A1 Prins Bernhardlaan Anna van Burenlaan ALPHRN : 16164",
       "link": "https://sirenes.app/incident/2027-01-01-ambulance-prins-bernhardlaan-alphen-aan-den-rijn-u5iai9",
       "date": "2027-01-01T01:28:17+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn — A2 Prins Bernhardlaan Anna van Burenlaan ALPHRN Directe inzet 16155",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-prins-bernhardlaan-alphen-aan-den-rijn-u5f50a",
-      "date": "2027-01-01T01:25:52+00:00",
       "source": "Sirenes.app",
       "city": "Alphen aan den Rijn"
     },
