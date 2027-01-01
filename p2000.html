@@ -16,6 +16,108 @@
 <script src="https://js.pusher.com/8.4.0/pusher.min.js"></script>
 <script>
 document.getElementById("headerDate").textContent=new Date().toLocaleDateString("nl-NL",{day:"2-digit",month:"2-digit",year:"numeric"});
+const knownCities=["Uithoorn","Nieuwkoop","Zevenhoven","Nieuwveen","Ter Aar","Noorden"];
+const seen=new Set();
+let shown=0;
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function pick(o,keys){for(const k of keys){if(o&&o[k]!=null&&o[k]!=="")return o[k]}return ""}
+function textOf(x){return String(pick(x,["readable_message","title","message","text","body","description"])||"")}
+function messageCity(x){
+ const geo=x.geocode||x.location||{};
+ return String(pick(x,["city","geocoded_city","place","town","municipality"])||pick(geo,["city","place","town","name"])||"");
+}
+function matches(x){
+ const city=messageCity(x).toLocaleLowerCase("nl-NL");
+ const text=(textOf(x)+" "+city).toLocaleLowerCase("nl-NL");
+ return knownCities.some(n=>city===n.toLocaleLowerCase("nl-NL")||text.includes(n.toLocaleLowerCase("nl-NL"))) ||
+        text.includes("kaag en braassem");
+}
+function cityOf(x){
+ const raw=messageCity(x);
+ const found=knownCities.find(n=>raw.toLocaleLowerCase("nl-NL").includes(n.toLocaleLowerCase("nl-NL")));
+ if(found)return found;
+ if((raw+" "+textOf(x)).toLocaleLowerCase("nl-NL").includes("kaag en braassem"))return "Kaag en Braassem";
+ return raw||"Regio";
+}
+function render(x){
+ const city=cityOf(x),title=textOf(x)||"P2000-melding";
+ const when=pick(x,["message_date","created_at","timestamp","time","date","sent_at","sended","sentAt","published_at","createdAt","datetime"]);
+ const service=String(pick(x,["discipline","service","dienst"])||"");
+ const geo=x.geocode||x.location||{};
+ const street=pick(x,["street","street_name","streetname","address","formatted_address","geocoded_address","address_text","location_address","location_name"])||pick(geo,["street","street_name","streetname","address","formatted_address"]);
+ const url=pick(x,["url","link"]);
+ const kind=(service+" "+title).toLocaleLowerCase("nl-NL");
+ let icon="📟";
+ if(/traumaheli|traumahelikopter|lifeliner|life.?liner|helikopter|mmt/.test(kind))icon="🚁";
+ else if(/ambulance|ambu/.test(kind))icon="🚑";
+ else if(/brandweer|brand.?weer/.test(kind))icon="🚒";
+ else if(/politie|police/.test(kind))icon="🚓";
+ let date="Tijd onbekend";
+ if(when){let d;if(typeof when==="number"||(typeof when==="string"&&/^\\d{10,13}$/.test(when.trim()))){const n=Number(when);d=new Date(n<1e12?n*1000:n)}else{d=new Date(when)}if(!isNaN(d))date=d.toLocaleString("nl-NL",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"})}
+ return '<article class="story"><h2><span class="tag" title="'+esc(service||city)+'">'+icon+'</span>'+esc(title)+'</h2><div class="small">'+esc(city)+(street?' · '+esc(street):'')+(service?' · '+esc(service):'')+' · '+esc(date)+'</div>'+(url?'<p><a href="'+esc(url)+'" target="_blank" rel="noopener">Bekijk melding →</a></p>':'')+'</article>';
+}
+function addMessage(x,prepend=true){
+ if(!x||!matches(x))return;
+ const id=String(pick(x,["id","message_id","uuid"])||JSON.stringify(x));
+ if(seen.has(id))return;
+ seen.add(id);
+ const items=document.getElementById("items");
+ if(shown===0)items.innerHTML="";
+ if(prepend)items.insertAdjacentHTML("afterbegin",render(x));else items.insertAdjacentHTML("beforeend",render(x));
+ shown++;
+ while(items.children.length>100)items.removeChild(items.lastElementChild);
+ document.getElementById("state").textContent=shown+" meldingen getoond";
+}
+async function load(){
+ const b=document.getElementById("refresh");b.disabled=true;
+ document.getElementById("state").textContent="Actuele meldingen ophalen…";
+ try{
+  const requests=knownCities.map(city=>({city,params:{"filter[city]":city,per_page:"100"}}));
+  requests.push({city:"Kaag en Braassem",params:{"filter[search]":"Kaag en Braassem",per_page:"100"}});
+  const batches=await Promise.all(requests.map(async item=>{
+   const u="https://p2000.network/api/p2000-messages?"+new URLSearchParams(item.params);
+   const r=await fetch(u,{cache:"no-store"});
+   if(!r.ok)throw Error("API-fout ("+r.status+")");
+   const j=await r.json();
+   return Array.isArray(j.data)?j.data:[];
+  }));
+  const all=batches.flat().sort((a,b)=>new Date(pick(a,["message_date","created_at","timestamp","time","date","sent_at"]))-new Date(pick(b,["message_date","created_at","timestamp","time","date","sent_at"])));
+  all.forEach(x=>addMessage(x,false));
+  document.getElementById("state").textContent=shown+" meldingen gevonden";
+  document.getElementById("updated").textContent="Laatst gecontroleerd: "+new Date().toLocaleString("nl-NL")+" · liveverbinding wordt gestart";
+  if(shown===0)document.getElementById("items").innerHTML="<p>Op dit moment zijn er geen recente meldingen gevonden voor de geselecteerde plaatsen. De pagina blijft luisteren naar nieuwe meldingen.</p>";
+ }catch(e){
+  document.getElementById("state").textContent="Meldingen tijdelijk niet beschikbaar";
+  document.getElementById("updated").textContent="API-fout: "+e.message;
+  document.getElementById("items").innerHTML='<p class="notice">De P2000-bron kon niet worden bereikt. De pagina probeert het automatisch opnieuw.</p>';
+ }finally{b.disabled=false;}
+}
+function startLive(){
+ if(typeof Pusher==="undefined"){
+  document.getElementById("updated").textContent="Liveverbinding niet geladen; automatische controle blijft actief.";
+  return;
+ }
+ const client=new Pusher("p2000live",{cluster:"mt1",wsHost:"p2000.network",wsPort:443,wssPort:443,forceTLS:true,enabledTransports:["ws","wss"]});
+ const channel=client.subscribe("p2000-messages");
+ channel.bind("App\\Events\\P2000Message\\Created",message=>{
+  addMessage(message,true);
+  document.getElementById("updated").textContent="Live bijgewerkt: "+new Date().toLocaleTimeString("nl-NL");
+ });
+ channel.bind("pusher:subscription_succeeded",()=>{
+  document.getElementById("updated").textContent="Liveverbinding actief · "+new Date().toLocaleTimeString("nl-NL");
+ });
+ channel.bind("pusher:subscription_error",()=>{
+  document.getElementById("updated").textContent="Liveverbinding niet beschikbaar; automatische controle blijft actief.";
+ });
+ client.connection.bind("error",()=>{
+  document.getElementById("updated").textContent="Liveverbinding wordt hersteld…";
+ });
+}
+load().then(startLive);
+setInterval(load,60000);
+</script>
+<script>
+document.getElementById("headerDate").textContent=new Date().toLocaleDateString("nl-NL",{day:"2-digit",month:"2-digit",year:"numeric"});
 const allowed=["uithoorn","nieuwkoop","zevenhoven","nieuwveen","ter aar","kaag en braassem","noorden"];
 const knownCities=["Uithoorn","Nieuwkoop","Zevenhoven","Nieuwveen","Ter Aar","Kaag en Braassem","Noorden"];
 const seen=new Set();
