@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:20:59.513959+00:00",
+  "updated": "2027-01-01T13:26:17.385747+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -245,6 +245,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Sint Jorisstraat, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Sint Jorisstraat, Alphen aan den Rijn — A2 Sint Jorisstraat ALPHRN : 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-sint-jorisstraat-alphen-aan-den-rijn-l7kjh8",
+      "date": "2027-01-01T13:23:50+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Emmalaan, Woubrugge",
+      "description": "Ambulance zo spoedig mogelijk · Emmalaan, Woubrugge — A2 Emmalaan WOUBRG : 16162",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-emmalaan-woubrugge-lrjqv6",
+      "date": "2027-01-01T13:23:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Talmastraat 1182, Amstelveen",
       "description": "Ambulance zo spoedig mogelijk · Talmastraat 1182, Amstelveen — A2 13174 Talmastraat 1182 Amstelveen 260",
@@ -1078,14 +1094,6 @@
       "city": "Nieuwkoop"
     },
     {
-      "title": "Brandweer-uitruk · Laag Boskoop, Boskoop",
-      "description": "Brandweer-uitruk · Laag Boskoop, Boskoop — P 2 BDH-19 BR afval Laag Boskoop Boskoop 162234",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-laag-boskoop-boskoop-1hmcp1",
-      "date": "2026-12-31T21:53:57+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
       "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13178 Zwarteweg 1431 Aalsmeer 128832",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-6y4n8u",
@@ -1436,14 +1444,6 @@
       "date": "2026-12-31T04:39:08+00:00",
       "source": "Sirenes.app",
       "city": "Kaag en Braassem"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Vrijenhoek, Zevenhoven",
-      "description": "Ambulance zo spoedig mogelijk · Vrijenhoek, Zevenhoven — A2 Vrijenhoek ZEVNHV : 16164",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-vrijenhoek-zevenhoven-1d4q51",
-      "date": "2026-12-31T03:46:08+00:00",
-      "source": "Sirenes.app",
-      "city": "Nieuwkoop"
     }
   ],
   "sirenes_errors": [],
