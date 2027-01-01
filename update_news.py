@@ -186,11 +186,27 @@ def main():
         except Exception as exc:
             sirenes_errors.append(gemeente["name"] + ": " + type(exc).__name__ + ": " + str(exc)[:120])
     police_items, police_errors = [], []
+    # Officiele politiefeeds proberen; regionale nieuwsbronnen zijn de fallback.
     for feed in POLICE_FEEDS:
         try:
             police_items.extend(fetch(feed))
         except Exception as exc:
             police_errors.append(f'{feed["name"]}: {type(exc).__name__}: {str(exc)[:120]}')
+    police_keywords = (
+        "politie", "aangehouden", "aanhouding", "arrestatie", "verdachte",
+        "inbraak", "overval", "beroving", "diefstal", "vermissing",
+        "mishandeling", "oplichting", "fraude", "ongeval", "ongeluk",
+        "brand", "steekincident", "schietincident", "vernieling",
+        "verkeerscontrole", "hulpdiensten", "woninginbraak", "drug"
+    )
+    for feed in FEEDS:
+        try:
+            for item in fetch(feed):
+                text = (item["title"] + " " + item["description"]).lower()
+                if any(word in text for word in police_keywords):
+                    police_items.append(item)
+        except Exception:
+            pass
     def timestamp(item):
         try:
             return datetime.fromisoformat(item["date"].replace("Z", "+00:00")).timestamp()
