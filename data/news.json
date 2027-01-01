@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:52:36.177255+00:00",
+  "updated": "2027-01-01T20:14:57.629758+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -461,6 +461,30 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-sqmvxs",
+      "date": "2027-01-01T20:12:52+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Akerboomseweg, Zwammerdam",
+      "description": "Ambulance zo spoedig mogelijk · Akerboomseweg, Zwammerdam — A2 Akerboomseweg ZWAMMD : 16161",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-akerboomseweg-zwammerdam-ueki3m",
+      "date": "2027-01-01T20:12:31+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Bankrashof, Amstelveen",
+      "description": "Brandweer-uitruk · Bankrashof, Amstelveen — P 2 BAD-01 BR wegvervoer (fiets) Bankrashof Amstelveen 135131",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-bankrashof-amstelveen-u4o1wm",
+      "date": "2027-01-01T20:06:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop",
       "description": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop — A2 Azalealaan BOSKP Directe inzet 16161",
@@ -1334,22 +1358,6 @@
       "city": "Alphen aan den Rijn"
     },
     {
-      "title": "Ambulance zo spoedig mogelijk · Nieuwedijk, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Nieuwedijk, Alphen aan den Rijn — A2 Nieuwedijk ALPHRN Directe inzet 16164",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-nieuwedijk-alphen-aan-den-rijn-s10e8e",
-      "date": "2027-01-01T01:17:29+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn — A2 Grijpensteinstraat ALPHRN : 16165",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-grijpensteinstraat-alphen-aan-den-rijn-kqjrv2",
-      "date": "2027-01-01T01:15:29+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Brandweer-uitruk · Clusiusstraat, Aalsmeer",
       "description": "Brandweer-uitruk · Clusiusstraat, Aalsmeer — P 2 BR afval Clusiusstraat Aalsmeer 135231",
       "link": "https://sirenes.app/incident/2027-01-01-brandweer-clusiusstraat-aalsmeer-jn9n6r",
@@ -1652,14 +1660,6 @@
       "date": "2026-12-31T12:21:07+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
-    },
-    {
-      "title": "Spoedrit ambulance · Gerberastraat 1431, Aalsmeer",
-      "description": "Spoedrit ambulance · Gerberastraat 1431, Aalsmeer — A1 13177 Gerberastraat 1431 Aalsmeer 128621",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-gerberastraat-aalsmeer-j3mtky",
-      "date": "2026-12-31T12:06:54+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
     }
   ],
   "sirenes_errors": [],
