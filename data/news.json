@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:59:46.792322+00:00",
+  "updated": "2027-01-01T22:28:26.743123+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -445,6 +445,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen",
+      "description": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen — A1 13175 Laan van de Helende Meesters 1186 Amstelveen 391",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-laan-van-de-helende-meesters-amstelveen-8jkzva",
+      "date": "2027-01-01T22:10:46+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Meteoorlaan, Alphen aan den Rijn",
       "description": "Ambulance zo spoedig mogelijk · Meteoorlaan, Alphen aan den Rijn — A2 AZLDP (14) HAP De LIMES (Alphen) Meteoorlaan ALPHRN : 16160",
@@ -1634,14 +1642,6 @@
       "description": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen — A1 13108 Meerhuysen 1181 Amstelveen 128641",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-meerhuysen-amstelveen-lp5mvc",
       "date": "2026-12-31T12:42:20+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Spoedrit ambulance · Max Havelaarlaan 1183, Amstelveen",
-      "description": "Spoedrit ambulance · Max Havelaarlaan 1183, Amstelveen — A1 13178 Max Havelaarlaan 1183 Amstelveen 128638",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-max-havelaarlaan-amstelveen-hpiubl",
-      "date": "2026-12-31T12:31:42+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
     }
