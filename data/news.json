@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:26:23.238896+00:00",
+  "updated": "2027-01-01T23:56:26.357947+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -429,6 +429,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Jeanne Darclaan, Amstelveen",
+      "description": "Spoedrit ambulance · Jeanne Darclaan, Amstelveen — A1 13176 Jeanne d'Arclaan 1183 Amstelveen 400",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-jeanne-darclaan-amstelveen-34yh6v",
+      "date": "2027-01-01T23:43:09+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Mijdrecht",
+      "description": "Ambulance zo spoedig mogelijk · Mijdrecht — A2 Mijdrecht 628",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-mijdrecht-1qihmd",
+      "date": "2027-01-01T23:28:14+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop",
       "description": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop — A2 Azalealaan BOSKP Directe inzet 16162",
@@ -1612,22 +1628,6 @@
       "date": "2026-12-31T12:56:57+00:00",
       "source": "Sirenes.app",
       "city": "De Ronde Venen"
-    },
-    {
-      "title": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen",
-      "description": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen — A1 13179 Meerhuysen 1181 Amstelveen 128648",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-meerhuysen-amstelveen-rquj1z",
-      "date": "2026-12-31T12:51:22+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen",
-      "description": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen — A1 13108 Meerhuysen 1181 Amstelveen 128641",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-meerhuysen-amstelveen-lp5mvc",
-      "date": "2026-12-31T12:42:20+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
     }
   ],
   "sirenes_errors": [],
