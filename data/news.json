@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:59:39.741337+00:00",
+  "updated": "2027-01-01T17:21:56.869367+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -213,6 +213,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Oem van Wijngaarden, Benthuizen",
+      "description": "Ambulance zo spoedig mogelijk · Oem van Wijngaarden, Benthuizen — A2 Oem van Wijngaarden BENTHZ Directe inzet 16154",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-oem-van-wijngaarden-benthuizen-mmwrel",
+      "date": "2027-01-01T16:59:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Spoedrit ambulance · Augusta de Witlaan 1187, Amstelveen",
       "description": "Spoedrit ambulance · Augusta de Witlaan 1187, Amstelveen — A1 13180 Augusta de Witlaan 1187 Amstelveen 324",
@@ -1098,14 +1106,6 @@
       "description": "Ambulance zo spoedig mogelijk · Rijndijk, Hazerswoude-Rijndijk — A2 Rijndijk HAZRDK : 16160",
       "link": "https://sirenes.app/incident/2027-01-01-ambulance-rijndijk-hazerswoude-rijndijk-ox8ed6",
       "date": "2027-01-01T01:01:35+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Brandweer met spoed · Bachsingel, Alphen aan den Rijn",
-      "description": "Brandweer met spoed · Bachsingel, Alphen aan den Rijn — P 1 BDH-18 BR berm/bosschage Bachsingel Alphen aan den Rijn 162233",
-      "link": "https://sirenes.app/incident/2027-01-01-brandweer-bachsingel-alphen-aan-den-rijn-2ins5e",
-      "date": "2027-01-01T01:00:16+00:00",
       "source": "Sirenes.app",
       "city": "Alphen aan den Rijn"
     },
