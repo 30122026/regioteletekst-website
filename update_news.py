@@ -15,6 +15,7 @@ FEEDS = [
 ]
 POLICE_FEEDS = [
     {"name": "Aalsmeer", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/aalsmeer.xml", "region": "Politie 112"},
+    {"name": "Amstelveen", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/amstelveen.xml", "region": "Politie 112"},
     {"name": "Uithoorn", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/uithoorn.xml", "region": "Politie 112"},
     {"name": "De Ronde Venen", "url": "https://rss.politie.nl/rss/ab/gemeenten/utrecht/de-ronde-venen.xml", "region": "Politie 112"},
     {"name": "Alphen aan den Rijn", "url": "https://rss.politie.nl/rss/ab/gemeenten/zuid-holland/alphen-aan-den-rijn.xml", "region": "Politie 112"},
@@ -185,11 +186,11 @@ def main():
         except Exception as exc:
             sirenes_errors.append(gemeente["name"] + ": " + type(exc).__name__ + ": " + str(exc)[:120])
     police_items, police_errors = [], []
-    for location in POLICE_API_LOCATIONS:
+    for feed in POLICE_FEEDS:
         try:
-            police_items.extend(fetch_police_api(location))
+            police_items.extend(fetch(feed))
         except Exception as exc:
-            police_errors.append(f'{location["name"]}: {type(exc).__name__}')
+            police_errors.append(f'{feed["name"]}: {type(exc).__name__}: {str(exc)[:120]}')
     def timestamp(item):
         try:
             return datetime.fromisoformat(item["date"].replace("Z", "+00:00")).timestamp()
