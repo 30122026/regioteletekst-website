@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T13:13:37.572028+00:00",
+  "updated": "2027-01-01T13:20:59.513959+00:00",
   "items": [
+    {
+      "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
+      "description": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk UITHOORN/DE KWAKEL - De jaarwisseling in Uithoorn en De Kwakel is over het algemeen goed verlopen. Hoewel er op veel plekken vuurwerk werd afgestoken, bleef de situatie beheersbaar en zijn grote incidenten uitgebleven. In bei",
+      "link": "https://www.rickfm.nl/jaarwisseling-in-uithoorn-en-de-kwakel-goed-verlopen-ondanks-veel-vuurwerk/nieuws/item?1197965",
+      "date": "2027-01-01T13:57:19+01:00",
+      "source": "Rick FM",
+      "region": "Amstelland"
+    },
     {
       "title": "Nieuw wandelboekje neemt wandelaars mee door buitengebied",
       "description": "Een nieuw wandelboekje brengt dertien routes door het boerenland in de regio samen. Ook Kaag en Braassem is met een wandelroute in het boekje vertegenwoordigd. Wethouder Relus Breeuwsma overhandigde het boekje aan wethouder Nick van Egmond van Kaag en Braassem.",
@@ -160,14 +168,6 @@
       "date": "2026-12-18T15:43:00+00:00",
       "source": "Studio Alphen",
       "region": "Groene Hart"
-    },
-    {
-      "title": "Veel handgemaakte producten en kerstsfeer op kerstmarkt bij de Proeftuin in Boskoop",
-      "description": "De Proeftuin in Boskoop stond afgelopen zaterdag en zondag helemaal in het teken van kerst. Bezoekers konden er terecht voor een gezellige kerstmarkt met zo'n veertig kramen, waar vooral veel handgemaakte producten te vinden waren. Van zelfgemaakte kaarsen en zeepjes tot bijzondere kazen, stenen en ",
-      "link": "https://www.studioalphen.nl/nieuws/veel-handgemaakte-producten-en-kerstsfeer-op-kerstmarkt-bij-de-proeftuin-in-boskoop/",
-      "date": "2026-12-18T13:16:00+00:00",
-      "source": "Studio Alphen",
-      "region": "Groene Hart"
     }
   ],
   "police_items": [
@@ -245,6 +245,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Talmastraat 1182, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Talmastraat 1182, Amstelveen — A2 13174 Talmastraat 1182 Amstelveen 260",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-talmastraat-amstelveen-g2w8gc",
+      "date": "2027-01-01T13:13:48+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Dennenlaan, Leimuiden",
       "description": "Ambulance zo spoedig mogelijk · Dennenlaan, Leimuiden — A2 Dennenlaan LEIMDN : 16372",
@@ -1436,20 +1444,12 @@
       "date": "2026-12-31T03:46:08+00:00",
       "source": "Sirenes.app",
       "city": "Nieuwkoop"
-    },
-    {
-      "title": "Spoedrit ambulance · Amprestraat, Kudelstaart",
-      "description": "Spoedrit ambulance · Amprestraat, Kudelstaart — A1 13175 Amperestraat 1433 Kudelstaart 128463",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-amprestraat-kudelstaart-odyn97",
-      "date": "2026-12-31T00:22:00+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
     }
   ],
   "sirenes_errors": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: URLError"
+    "RTV Midden Holland: ParseError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError: HTTP Error 403: Forbidden",
