@@ -93,6 +93,65 @@ def fetch_de_kwakel():
         })
     return results[:30]
 
+
+class RadioArchiefParser(HTMLParser):
+    """Leest de links in het onderdeel 'Het Radio Archief' van de homepage."""
+    def __init__(self):
+        super().__init__()
+        self.in_archive = False
+        self.current = None
+        self.items = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "a" and self.in_archive:
+            href = dict(attrs).get("href", "").strip()
+            if href and not href.startswith(("#", "mailto:", "javascript:")):
+                self.current = {"href": href, "title": ""}
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.current is not None:
+            title = clean(self.current["title"])
+            href = self.current["href"]
+            if title and len(title) > 3:
+                if href.startswith("/"):
+                    href = "https://jankonst.nl" + href
+                elif not href.startswith(("http://", "https://")):
+                    href = "https://jankonst.nl/" + href.lstrip("./")
+                if href.startswith("https://jankonst.nl/"):
+                    self.items.append({"title": title, "link": href})
+            self.current = None
+
+    def handle_data(self, data):
+        value = clean(data)
+        if value == "Het Radio Archief":
+            self.in_archive = True
+        elif value == "De stichting steunen":
+            self.in_archive = False
+        if self.current is not None:
+            self.current["title"] += " " + data
+
+def fetch_radio_archief():
+    url = "https://jankonst.nl/"
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; RegioTeletekst/1.0)", "Accept": "text/html"})
+    with urlopen(request, timeout=25) as response:
+        page = response.read(4_000_000).decode("utf-8", errors="replace")
+    parser = RadioArchiefParser()
+    parser.feed(page)
+    results, seen = [], set()
+    for item in parser.items:
+        if item["link"] in seen:
+            continue
+        seen.add(item["link"])
+        results.append({
+            "title": item["title"],
+            "description": "Nieuw onderdeel uit het historische radioarchief van De Kwakel.",
+            "link": item["link"],
+            "date": "",
+            "source": "Stichting Radio Archief De Kwakel",
+            "region": "Amstelland",
+        })
+    return results[:30]
+
 def fetch_studio_nieuwkoop():
     url = "https://studionieuwkoop.nl/nieuws/"
     request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; RegioTeletekst/1.0)", "Accept": "text/html"})
