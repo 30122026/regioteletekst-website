@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:46:06.280250+00:00",
+  "updated": "2027-01-01T14:28:43.207074+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -245,6 +245,70 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Amsteldijk Zuid 1188, Amstelveen",
+      "description": "Spoedrit ambulance · Amsteldijk Zuid 1188, Amstelveen — A1 13178 Amsteldijk Zuid 1188 Amstelveen 282",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-amsteldijk-zuid-amstelveen-2dru85",
+      "date": "2027-01-01T14:26:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Brandweer met spoed · Amsteldijk Zuid, Amstelveen",
+      "description": "Brandweer met spoed · Amsteldijk Zuid, Amstelveen — P 1 BAD-03 Ass. Ambu (afhijsen) Ons Tweede Thuis WV Sluiszicht Amsteldijk Zuid Amstelveen 135151 135131",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-amsteldijk-zuid-amstelveen-akexdp",
+      "date": "2027-01-01T14:25:30+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Vuurliniehof 1424, De Kwakel",
+      "description": "Spoedrit ambulance · Vuurliniehof 1424, De Kwakel — A1 13901 Vuurliniehof 1424 De Kwakel 279",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vuurliniehof-de-kwakel-77dfut",
+      "date": "2027-01-01T14:12:39+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Brandweer met spoed · Vuurliniehof, De Kwakel",
+      "description": "Brandweer met spoed · Vuurliniehof, De Kwakel — P 1 BAD-01 Ass. Ambu (afhijsen) Vuurliniehof De Kwakel 091352 135331",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-vuurliniehof-de-kwakel-59g800",
+      "date": "2027-01-01T14:12:33+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Spoedrit ambulance · Amsteldijk Zuid 1188, Amstelveen",
+      "description": "Spoedrit ambulance · Amsteldijk Zuid 1188, Amstelveen — A1 13180 Amsteldijk Zuid 1188 Amstelveen 277",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-amsteldijk-zuid-amstelveen-6nw7ki",
+      "date": "2027-01-01T14:07:07+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Geplande ambulancezorg · Polderpeil, Alphen aan den Rijn",
+      "description": "Geplande ambulancezorg · Polderpeil, Alphen aan den Rijn — B2 Polderpeil ALPHRN : 16283",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-polderpeil-alphen-aan-den-rijn-b0z7hq",
+      "date": "2027-01-01T14:02:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Vuurliniehof 1424, De Kwakel",
+      "description": "Spoedrit ambulance · Vuurliniehof 1424, De Kwakel — A1 13177 Vuurliniehof 1424 De Kwakel 273",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vuurliniehof-de-kwakel-w0h2la",
+      "date": "2027-01-01T13:55:26+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Spoedrit ambulance · Vuurliniehof 1424, De Kwakel",
+      "description": "Spoedrit ambulance · Vuurliniehof 1424, De Kwakel — A1 13179 Vuurliniehof 1424 De Kwakel 272",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vuurliniehof-de-kwakel-wufvo7",
+      "date": "2027-01-01T13:54:56+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
     {
       "title": "Brandweer-uitruk · Emmalaan, Woubrugge",
       "description": "Brandweer-uitruk · Emmalaan, Woubrugge — P 2 BDH-06 Ongeval (afhijsen) Emmalaan Woubrugge 162252 162033",
@@ -1078,14 +1142,6 @@
       "city": "Alphen aan den Rijn"
     },
     {
-      "title": "Ambulance zo spoedig mogelijk · Aalhorst, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Aalhorst, Alphen aan den Rijn — A2 Aalhorst ALPHRN Directe inzet 16160",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-aalhorst-alphen-aan-den-rijn-f3sy1d",
-      "date": "2026-12-31T22:12:12+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn",
       "description": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn — A1 13177 Ondernemingsweg 1422 Uithoorn 128845",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-ondernemingsweg-uithoorn-fns5fb",
@@ -1388,62 +1444,6 @@
       "date": "2026-12-31T08:11:24+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
-    },
-    {
-      "title": "Geplande ambulancezorg · Laan van de Helende Meesters 1186, Amstelveen",
-      "description": "Geplande ambulancezorg · Laan van de Helende Meesters 1186, Amstelveen — B2 13203 Laan van de Helende Meesters 1186 Amstelveen 128521",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-laan-van-de-helende-meesters-amstelveen-kvfxci",
-      "date": "2026-12-31T07:23:45+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Spoedrit ambulance · Pc Hooftlaan, Uithoorn",
-      "description": "Spoedrit ambulance · Pc Hooftlaan, Uithoorn — A1 13179 P.C. Hooftlaan 1422 Uithoorn 128519",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-pc-hooftlaan-uithoorn-kjz36e",
-      "date": "2026-12-31T07:14:31+00:00",
-      "source": "Sirenes.app",
-      "city": "Uithoorn"
-    },
-    {
-      "title": "Geplande ambulancezorg · Groenelaan 1186, Amstelveen",
-      "description": "Geplande ambulancezorg · Groenelaan 1186, Amstelveen — B2 13201 Groenelaan 1186 Amstelveen 128517",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-groenelaan-amstelveen-mrz285",
-      "date": "2026-12-31T07:08:25+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen",
-      "description": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen — A2 Ambulancepost Nieuwveen Schoterhoek NWVEEN VWS 16166",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-schoterhoek-nieuwveen-jpx4li",
-      "date": "2026-12-31T07:03:42+00:00",
-      "source": "Sirenes.app",
-      "city": "Nieuwkoop"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
-      "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13177 Zwarteweg 1431 Aalsmeer 128516",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-twt96j",
-      "date": "2026-12-31T06:56:37+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
-    },
-    {
-      "title": "Spoedrit ambulance · Mijdrecht",
-      "description": "Spoedrit ambulance · Mijdrecht — A1 Mijdrecht 215443",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-mijdrecht-fdmxip",
-      "date": "2026-12-31T05:39:14+00:00",
-      "source": "Sirenes.app",
-      "city": "De Ronde Venen"
-    },
-    {
-      "title": "Spoedrit ambulance · Knobbelzwaan 1422, Uithoorn",
-      "description": "Spoedrit ambulance · Knobbelzwaan 1422, Uithoorn — A1 13166 Knobbelzwaan 1422 Uithoorn 128497",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-knobbelzwaan-uithoorn-bapuae",
-      "date": "2026-12-31T05:09:27+00:00",
-      "source": "Sirenes.app",
-      "city": "Uithoorn"
     }
   ],
   "sirenes_errors": [],
