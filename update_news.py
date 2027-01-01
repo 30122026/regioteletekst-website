@@ -103,8 +103,8 @@ def main():
             return datetime.fromisoformat(item["date"].replace("Z", "+00:00")).timestamp()
         except Exception:
             return 0
-    # Pagina 101 (Amstelland) en 102 (Groene Hart): maximaal 7 dagen oud.
-    cutoff = datetime.now(timezone.utc).timestamp() - 7 * 24 * 60 * 60
+    # Pagina 101 (Amstelland) en 102 (Groene Hart): maximaal 14 dagen oud.
+    cutoff = datetime.now(timezone.utc).timestamp() - 14 * 24 * 60 * 60
     items = [
         item for item in items
         if item["region"] not in ("Amstelland", "Groene Hart")
@@ -123,7 +123,7 @@ def main():
             police_unique.append(item)
     payload = {
         "updated": datetime.now(timezone.utc).isoformat(),
-        "items": unique[:80],
+        "items": unique[:150],
         "police_items": police_unique[:100],
         "errors": errors,
         "police_errors": police_errors,
