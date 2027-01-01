@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:38:46.470641+00:00",
+  "updated": "2027-01-01T13:43:38.710111+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -245,6 +245,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Brandweer-uitruk · Emmalaan, Woubrugge",
+      "description": "Brandweer-uitruk · Emmalaan, Woubrugge — P 2 BDH-06 Ongeval (afhijsen) Emmalaan Woubrugge 162252 162033",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-emmalaan-woubrugge-qixosj",
+      "date": "2027-01-01T13:38:39+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Sportlaan, Zevenhoven",
       "description": "Ambulance zo spoedig mogelijk · Sportlaan, Zevenhoven — A2 Sportlaan ZEVNHV Directe inzet 16165",
@@ -1436,14 +1444,6 @@
       "date": "2026-12-31T05:09:27+00:00",
       "source": "Sirenes.app",
       "city": "Uithoorn"
-    },
-    {
-      "title": "Spoedrit ambulance · Geerland 1433, Kudelstaart",
-      "description": "Spoedrit ambulance · Geerland 1433, Kudelstaart — A1 13175 Geerland 1433 Kudelstaart 128496",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-geerland-kudelstaart-l1ahq9",
-      "date": "2026-12-31T04:52:37+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
     }
   ],
   "sirenes_errors": [],
