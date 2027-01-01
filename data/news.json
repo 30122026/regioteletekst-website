@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:28:43.207074+00:00",
+  "updated": "2027-01-01T15:15:35.435500+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -245,6 +245,78 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Prins Bernhardlaan 1421, Uithoorn",
+      "description": "Spoedrit ambulance · Prins Bernhardlaan 1421, Uithoorn — A1 13177 Prins Bernhardlaan 1421 Uithoorn 296",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-prins-bernhardlaan-uithoorn-s0z05x",
+      "date": "2027-01-01T15:10:54+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Ambulance · Hefbrug, Alphen aan den Rijn",
+      "description": "Ambulance · Hefbrug, Alphen aan den Rijn — Passage Ambulance Hefbrug Gouwesluis Alphen",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-hefbrug-alphen-aan-den-rijn-yzon1g",
+      "date": "2027-01-01T15:09:48+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Fideliohof, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Fideliohof, Alphen aan den Rijn — A1 Fideliohof ALPHRN : 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-fideliohof-alphen-aan-den-rijn-zi3gga",
+      "date": "2027-01-01T15:05:44+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Lisdodde, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Lisdodde, Alphen aan den Rijn — A1 AMBU 17992 Lisdodde 2408LX Alphen aan den Rijn ALPHRN bon 470",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-lisdodde-alphen-aan-den-rijn-x2cjs9",
+      "date": "2027-01-01T14:54:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Lisdodde, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Lisdodde, Alphen aan den Rijn — A1 Lisdodde ALPHRN : MMT2",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-lisdodde-alphen-aan-den-rijn-0t4iqv",
+      "date": "2027-01-01T14:54:12+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Lisdodde, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Lisdodde, Alphen aan den Rijn — A1 Lisdodde ALPHRN : 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-lisdodde-alphen-aan-den-rijn-xw87d7",
+      "date": "2027-01-01T14:50:55+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Amstelhoek",
+      "description": "Ambulance zo spoedig mogelijk · Amstelhoek — A2 Amstelhoek 427",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-amstelhoek-6ruscn",
+      "date": "2027-01-01T14:42:54+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Eikenrodelaan 1181, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Eikenrodelaan 1181, Amstelveen — A2 13162 Eikenrodelaan 1181 Amstelveen 287",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-eikenrodelaan-amstelveen-zb7xhv",
+      "date": "2027-01-01T14:41:16+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Groningenstraat, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Groningenstraat, Alphen aan den Rijn — A2 Groningenstraat ALPHRN : 16174",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-groningenstraat-alphen-aan-den-rijn-5cqiok",
+      "date": "2027-01-01T14:35:54+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Spoedrit ambulance · Amsteldijk Zuid 1188, Amstelveen",
       "description": "Spoedrit ambulance · Amsteldijk Zuid 1188, Amstelveen — A1 13178 Amsteldijk Zuid 1188 Amstelveen 282",
@@ -1046,22 +1118,6 @@
       "city": "Alphen aan den Rijn"
     },
     {
-      "title": "Ambulance zo spoedig mogelijk · Wielingen, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Wielingen, Alphen aan den Rijn — A2 Wielingen ALPHRN Directe inzet 16164",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-wielingen-alphen-aan-den-rijn-9xxcam",
-      "date": "2027-01-01T00:35:56+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Brandweer-uitruk · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn",
-      "description": "Brandweer-uitruk · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn — P 2 BDH-18 BR afval Jan Nieuwenhuijzenstraat Alphen aan den Rijn 162233",
-      "link": "https://sirenes.app/incident/2027-01-01-brandweer-jan-nieuwenhuijzenstraat-alphen-aan-den-rijn-a72o1s",
-      "date": "2027-01-01T00:27:01+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Brandweer-uitruk · Hugo de Vriesstraat, Aalsmeer",
       "description": "Brandweer-uitruk · Hugo de Vriesstraat, Aalsmeer — P 2 BR container Hugo de Vriesstraat Aalsmeer 135231",
       "link": "https://sirenes.app/incident/2027-01-01-brandweer-hugo-de-vriesstraat-aalsmeer-m84fj7",
@@ -1094,14 +1150,6 @@
       "city": "Uithoorn"
     },
     {
-      "title": "Brandweer met spoed · Dorpsstraat, Hazerswoude-Dorp",
-      "description": "Brandweer met spoed · Dorpsstraat, Hazerswoude-Dorp — P 1 BDH-16 BR wegvervoer (caravan) Dorpsstraat Hazerswoude-Dorp 162237",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-dorpsstraat-hazerswoude-dorp-6znhap",
-      "date": "2026-12-31T23:40:12+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Brandweer-uitruk · Uilenstede, Amstelveen",
       "description": "Brandweer-uitruk · Uilenstede, Amstelveen — P 2 Liftopsluiting Uilenstede Amstelveen 135131",
       "link": "https://sirenes.app/incident/2026-12-31-brandweer-uilenstede-amstelveen-6vz3iv",
@@ -1110,36 +1158,12 @@
       "city": "Amstelveen"
     },
     {
-      "title": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn — A2 Bar Amsterdam Julianastraat ALPHRN Directe inzet 16164",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-julianastraat-alphen-aan-den-rijn-evuij6",
-      "date": "2026-12-31T22:53:45+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn",
-      "description": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn — P 2 BDH-18 BR afval (OVD-B) Goeman Borgesiusstraat Tolstraat Alphen aan den Rijn 169291",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-goeman-borgesiusstraat-alphen-aan-den-rijn-hfwy0y",
-      "date": "2026-12-31T22:27:30+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Spoedrit ambulance · Weerdesteyn 1187, Amstelveen",
       "description": "Spoedrit ambulance · Weerdesteyn 1187, Amstelveen — A1 13163 Weerdesteyn 1187 Amstelveen 128849",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-weerdesteyn-amstelveen-b772q7",
       "date": "2026-12-31T22:23:22+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
-    },
-    {
-      "title": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn",
-      "description": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn — P 2 BDH-18 BR afval Goeman Borgesiusstraat Tolstraat Alphen aan den Rijn 162233",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-goeman-borgesiusstraat-alphen-aan-den-rijn-cit9me",
-      "date": "2026-12-31T22:21:21+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
     },
     {
       "title": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn",
@@ -1418,30 +1442,6 @@
       "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13180 Zwarteweg 1431 Aalsmeer 128568",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-dwruxo",
       "date": "2026-12-31T09:41:54+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
-    },
-    {
-      "title": "Geplande ambulancezorg · Kringloop 1186, Amstelveen",
-      "description": "Geplande ambulancezorg · Kringloop 1186, Amstelveen — B2 13204 Kringloop 1186 Amstelveen 128546",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-kringloop-amstelveen-zrsl79",
-      "date": "2026-12-31T08:45:26+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Geplande ambulancezorg · Fideliolaan 1183, Amstelveen",
-      "description": "Geplande ambulancezorg · Fideliolaan 1183, Amstelveen — B2 13205 Fideliolaan 1183 Amstelveen 128542",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-fideliolaan-amstelveen-wicby8",
-      "date": "2026-12-31T08:44:24+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · De Muzen 1431, Aalsmeer",
-      "description": "Ambulance zo spoedig mogelijk · De Muzen 1431, Aalsmeer — A2 13177 De Muzen 1431 Aalsmeer 128530",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-de-muzen-aalsmeer-vvs6p5",
-      "date": "2026-12-31T08:11:24+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
     }
