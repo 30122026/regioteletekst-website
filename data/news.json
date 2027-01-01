@@ -1,19 +1,11 @@
 {
-  "updated": "2027-01-01T04:49:49.942444+00:00",
+  "updated": "2027-01-01T05:45:17.078879+00:00",
   "items": [
     {
       "title": "Laptop dicht en de kroeg in: Aalsmeerders vieren traditioneel laatste werkdag aan de bar",
       "description": "Muziek, dansende mensen en stampvolle kroegen: in Aalsmeer is de laatste werkdag van het jaar uitgegroeid tot een groot dorpsfeest. Wat ooit begon als een borrel onder medewerkers van de bloemenveiling, is inmiddels een traditie waar steeds meer Aalsmeerders én bezoekers van buiten het dorp aan meed",
       "link": "https://www.nhnieuws.nl/nieuws/367031/laptop-dicht-en-de-kroeg-in-aalsmeerders-vieren-traditioneel-laatste-werkdag-aan-de-bar",
       "date": "2026-12-31T13:30:00+00:00",
-      "source": "NH Nieuws",
-      "region": "Amstelland"
-    },
-    {
-      "title": "Zes keer goed nieuws uit Noord-Holland om 2026 positief mee af te sluiten",
-      "description": "Het jaar 2026 in het nieuws bracht genoeg ellende. Maar gelukkig gebeurde er in Noord-Holland ook een hoop moois. In dit artikel blikken we terug op zes leuke, positieve verhalen die het afgelopen jaar in Noord-Holland zijn verschenen. Inwoners van Oudesluis openen een eigen bibliotheek Zo besloten ",
-      "link": "https://www.nhnieuws.nl/nieuws/367037/zes-keer-goed-nieuws-uit-noord-holland-om-2026-positief-mee-af-te-sluiten",
-      "date": "2026-12-31T11:00:00+00:00",
       "source": "NH Nieuws",
       "region": "Amstelland"
     },
@@ -53,7 +45,7 @@
   "police_items": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: HTTPError"
+    "RTV Midden Holland: URLError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError",
