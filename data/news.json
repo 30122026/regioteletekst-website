@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:56:50.042780+00:00",
+  "updated": "2027-01-01T16:17:37.194755+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -221,6 +221,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Krakeend 1423, Uithoorn",
+      "description": "Spoedrit ambulance · Krakeend 1423, Uithoorn — A1 13177 Krakeend 1423 Uithoorn 316",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-krakeend-uithoorn-sb5g7r",
+      "date": "2027-01-01T16:12:59+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Spoedrit ambulance · Beatrixstraat 1432, Aalsmeer",
+      "description": "Spoedrit ambulance · Beatrixstraat 1432, Aalsmeer — A1 13179 Beatrixstraat 1432 Aalsmeer 312",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-beatrixstraat-aalsmeer-tceowp",
+      "date": "2027-01-01T15:59:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
       "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16161",
@@ -1404,22 +1420,6 @@
       "date": "2026-12-31T11:03:11+00:00",
       "source": "Sirenes.app",
       "city": "Uithoorn"
-    },
-    {
-      "title": "Brandweer met spoed · Karel Doormanlaan, Uithoorn",
-      "description": "Brandweer met spoed · Karel Doormanlaan, Uithoorn — P 1 BAD-02 Reanimatie Karel Doormanlaan Uithoorn 135331",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-karel-doormanlaan-uithoorn-mss1c3",
-      "date": "2026-12-31T11:02:41+00:00",
-      "source": "Sirenes.app",
-      "city": "Uithoorn"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
-      "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13180 Zwarteweg 1431 Aalsmeer 128568",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-dwruxo",
-      "date": "2026-12-31T09:41:54+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
     }
   ],
   "sirenes_errors": [],
