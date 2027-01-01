@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:38:06.792659+00:00",
+  "updated": "2027-01-01T12:45:31.184961+00:00",
   "items": [
     {
       "title": "Nieuw wandelboekje neemt wandelaars mee door buitengebied",
@@ -172,6 +172,14 @@
   ],
   "police_items": [],
   "sirenes_items": [
+    {
+      "title": "Brandweer-uitruk · Frans ter Gastlaan, Amstelveen",
+      "description": "Brandweer-uitruk · Frans ter Gastlaan, Amstelveen — P 2 BAD-02 BR container (Ondergronds) Jan de Noordlaan Frans ter Gastlaan Amstelveen 135331",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-frans-ter-gastlaan-amstelveen-bqcw1c",
+      "date": "2027-01-01T12:44:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Spoedrit ambulance · Wilhelminaplein 1182, Amstelveen",
       "description": "Spoedrit ambulance · Wilhelminaplein 1182, Amstelveen — A1 13175 Wilhelminaplein 1182 Amstelveen 246",
@@ -1363,14 +1371,6 @@
       "date": "2026-12-31T00:07:14+00:00",
       "source": "Sirenes.app",
       "city": "Kaag en Braassem"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Vinkeveen",
-      "description": "Ambulance zo spoedig mogelijk · Vinkeveen — A2 Vinkeveen 215368",
-      "link": "https://sirenes.app/incident/2026-12-30-ambulance-vinkeveen-nrx2si",
-      "date": "2026-12-30T23:58:18+00:00",
-      "source": "Sirenes.app",
-      "city": "De Ronde Venen"
     }
   ],
   "sirenes_errors": [],
@@ -1379,11 +1379,15 @@
     "RTV Midden Holland: ParseError"
   ],
   "police_errors": [
-    "Aalsmeer / Uithoorn: JSONDecodeError",
-    "Nieuwkoop: JSONDecodeError",
-    "Alphen aan den Rijn: JSONDecodeError",
-    "Kaag en Braassem: JSONDecodeError",
-    "Bodegraven / Gouda: JSONDecodeError",
-    "Woerden: JSONDecodeError"
+    "Aalsmeer: HTTPError: HTTP Error 403: Forbidden",
+    "Amstelveen: HTTPError: HTTP Error 403: Forbidden",
+    "Uithoorn: HTTPError: HTTP Error 403: Forbidden",
+    "De Ronde Venen: HTTPError: HTTP Error 403: Forbidden",
+    "Alphen aan den Rijn: HTTPError: HTTP Error 403: Forbidden",
+    "Kaag en Braassem: HTTPError: HTTP Error 403: Forbidden",
+    "Nieuwkoop: HTTPError: HTTP Error 403: Forbidden",
+    "Bodegraven-Reeuwijk: HTTPError: HTTP Error 403: Forbidden",
+    "Gouda: HTTPError: HTTP Error 403: Forbidden",
+    "Woerden: HTTPError: HTTP Error 403: Forbidden"
   ]
 }
