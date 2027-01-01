@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:06:01.478020+00:00",
+  "updated": "2027-01-01T18:22:30.580054+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -205,6 +205,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop",
+      "description": "Ambulance zo spoedig mogelijk · Azalealaan, Boskoop — A2 Azalealaan BOSKP Directe inzet 16161",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-azalealaan-boskoop-disywt",
+      "date": "2027-01-01T18:14:55+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Politie · A4, Rijpwetering",
+      "description": "Politie · A4, Rijpwetering — Prio 4 A4 Li 26,8 RIJPWT Wegverkeer verkeersstremming (soort stremming: pechgeval)",
+      "link": "https://sirenes.app/incident/2027-01-01-politie-a4-rijpwetering-coxbbv",
+      "date": "2027-01-01T18:12:43+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Oem van Wijngaarden, Benthuizen",
       "description": "Ambulance zo spoedig mogelijk · Oem van Wijngaarden, Benthuizen — A2 Oem van Wijngaarden BENTHZ Directe inzet 16154",
@@ -1094,14 +1110,6 @@
       "city": "Uithoorn"
     },
     {
-      "title": "Ambulance zo spoedig mogelijk · Rijndijk, Hazerswoude-Rijndijk",
-      "description": "Ambulance zo spoedig mogelijk · Rijndijk, Hazerswoude-Rijndijk — A2 Rijndijk HAZRDK : 16160",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-rijndijk-hazerswoude-rijndijk-ox8ed6",
-      "date": "2027-01-01T01:01:35+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Spoedrit ambulance · Aak, Oude Wetering",
       "description": "Spoedrit ambulance · Aak, Oude Wetering — A1 Aak OUDWET : 16170",
       "link": "https://sirenes.app/incident/2027-01-01-ambulance-aak-oude-wetering-18azye",
@@ -1396,14 +1404,6 @@
       "date": "2026-12-31T12:06:54+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Hogedijk, Zevenhoven",
-      "description": "Ambulance zo spoedig mogelijk · Hogedijk, Zevenhoven — A2 Hogedijk ZEVNHV : 16163",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-hogedijk-zevenhoven-oaoml3",
-      "date": "2026-12-31T11:53:14+00:00",
-      "source": "Sirenes.app",
-      "city": "Nieuwkoop"
     }
   ],
   "sirenes_errors": [],
