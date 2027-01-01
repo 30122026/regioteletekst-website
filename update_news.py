@@ -46,6 +46,53 @@ class StudioNieuwkoopParser(HTMLParser):
         if self.current is not None:
             self.current["title"] += " " + data
 
+class DeKwakelParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.items = []
+        self.current = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "a":
+            return
+        attrs = dict(attrs)
+        href = attrs.get("href", "")
+        if re.match(r"^https?://de-kwakel\\.com/nieuws/\\d+/[^?#]+/?$", href) or re.match(r"^/nieuws/\\d+/[^?#]+/?$", href):
+            self.current = {"link": href if href.startswith("http") else "https://de-kwakel.com" + href, "title": ""}
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.current is not None:
+            title = clean(self.current["title"])
+            if title and title.lower() not in ("lees meer", "lees verder"):
+                self.items.append({"title": title, "link": self.current["link"]})
+            self.current = None
+
+    def handle_data(self, data):
+        if self.current is not None:
+            self.current["title"] += " " + data
+
+def fetch_de_kwakel():
+    url = "https://de-kwakel.com/nieuws/"
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; RegioTeletekst/1.0)", "Accept": "text/html"})
+    with urlopen(request, timeout=25) as response:
+        page = response.read(4_000_000).decode("utf-8", errors="replace")
+    parser = DeKwakelParser()
+    parser.feed(page)
+    results, seen = [], set()
+    for item in parser.items:
+        if item["link"] in seen or len(item["title"]) < 8:
+            continue
+        seen.add(item["link"])
+        results.append({
+            "title": item["title"],
+            "description": "",
+            "link": item["link"],
+            "date": "",
+            "source": "De Kwakel Toen & Nu",
+            "region": "Amstelland",
+        })
+    return results[:30]
+
 def fetch_studio_nieuwkoop():
     url = "https://studionieuwkoop.nl/nieuws/"
     request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; RegioTeletekst/1.0)", "Accept": "text/html"})
@@ -238,6 +285,10 @@ def main():
         items.extend(fetch_studio_nieuwkoop())
     except Exception as exc:
         errors.append(f"Studio Nieuwkoop: {type(exc).__name__}: {str(exc)[:120]}")
+    try:
+        items.extend(fetch_de_kwakel())
+    except Exception as exc:
+        errors.append(f"De Kwakel: {type(exc).__name__}: {str(exc)[:120]}")
     sirenes_items, sirenes_errors = [], []
     for gemeente in SIRENES_GEMEENTEN:
         try:
@@ -277,6 +328,7 @@ def main():
         item for item in items
         if item["region"] not in ("Amstelland", "Groene Hart")
         or item["source"] == "Studio Nieuwkoop"
+        or item["source"] == "De Kwakel Toen & Nu"
         or (timestamp(item) > 0 and timestamp(item) >= cutoff)
     ]
     items.sort(key=timestamp, reverse=True)
