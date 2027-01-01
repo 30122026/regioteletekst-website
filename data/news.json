@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:50:42.042763+00:00",
+  "updated": "2027-01-01T13:07:27.505702+00:00",
   "items": [
     {
       "title": "Nieuw wandelboekje neemt wandelaars mee door buitengebied",
@@ -245,6 +245,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Dennenlaan, Leimuiden",
+      "description": "Ambulance zo spoedig mogelijk · Dennenlaan, Leimuiden — A2 Dennenlaan LEIMDN : 16372",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-dennenlaan-leimuiden-jg0vh7",
+      "date": "2027-01-01T13:05:59+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Binkhorst, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Binkhorst, Alphen aan den Rijn — A2 Binkhorst ALPHRN Directe inzet 16162",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-binkhorst-alphen-aan-den-rijn-hi0i4f",
+      "date": "2027-01-01T13:02:57+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Brandweer-uitruk · Frans ter Gastlaan, Amstelveen",
       "description": "Brandweer-uitruk · Frans ter Gastlaan, Amstelveen — P 2 BAD-02 BR container (Ondergronds) Jan de Noordlaan Frans ter Gastlaan Amstelveen 135331",
@@ -1070,14 +1086,6 @@
       "city": "Aalsmeer"
     },
     {
-      "title": "Brandweer-uitruk · Zwarte Pad, Boskoop",
-      "description": "Brandweer-uitruk · Zwarte Pad, Boskoop — P 2 BDH-19 BR afval Zwarte Pad Boskoop 162234",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-zwarte-pad-boskoop-2i4p5c",
-      "date": "2026-12-31T21:25:52+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Brandweer met spoed · Karolus, Mijdrecht",
       "description": "Brandweer met spoed · Karolus, Mijdrecht — P 1 BMD-04 BR wegvervoer (Auto) Karolus Mijdrecht 091331",
       "link": "https://sirenes.app/incident/2026-12-31-brandweer-karolus-mijdrecht-xgs5we",
@@ -1436,14 +1444,6 @@
       "date": "2026-12-31T00:22:00+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
-    },
-    {
-      "title": "Spoedrit ambulance · Zuidzijderweg, Oud Ade",
-      "description": "Spoedrit ambulance · Zuidzijderweg, Oud Ade — A1 Zuidzijderweg OUDADE : 16187",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zuidzijderweg-oud-ade-pskxtn",
-      "date": "2026-12-31T00:07:14+00:00",
-      "source": "Sirenes.app",
-      "city": "Kaag en Braassem"
     }
   ],
   "sirenes_errors": [],
