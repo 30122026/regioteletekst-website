@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 import json, re, html
+from html.parser import HTMLParser
 
 FEEDS = [
     {"name": "NH Nieuws", "url": "https://rss.nhnieuws.nl/rss", "region": "Amstelland"},
@@ -14,6 +15,59 @@ FEEDS = [
     {"name": "RTV Midden Holland", "url": "https://rtvmiddenholland.nl/feed/", "region": "Groene Hart"},
     {"name": "Omroep West", "url": "https://www.omroepwest.nl/rss/index.xml", "region": "Groene Hart"},
 ]
+
+class StudioNieuwkoopParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.items = []
+        self.current = None
+        self.depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag.lower() == "a":
+            href = attrs.get("href", "")
+            if re.match(r"^https?://studionieuwkoop\\.nl/nieuws/[^?#]+/?$", href) or re.match(r"^/nieuws/[^?#]+/?$", href):
+                if self.current is None:
+                    self.current = {"href": href if href.startswith("http") else "https://studionieuwkoop.nl" + href, "title": ""}
+                    self.depth = 1
+        elif self.current is not None and tag.lower() in ("span", "strong", "h2", "h3"):
+            self.depth += 1
+
+    def handle_endtag(self, tag):
+        if self.current is not None and tag.lower() == "a":
+            title = clean(self.current["title"])
+            if title and len(title) > 8:
+                self.items.append({"title": title, "link": self.current["href"]})
+            self.current = None
+            self.depth = 0
+
+    def handle_data(self, data):
+        if self.current is not None:
+            self.current["title"] += " " + data
+
+def fetch_studio_nieuwkoop():
+    url = "https://studionieuwkoop.nl/nieuws/"
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; RegioTeletekst/1.0)", "Accept": "text/html"})
+    with urlopen(request, timeout=25) as response:
+        page = response.read(4_000_000).decode("utf-8", errors="replace")
+    parser = StudioNieuwkoopParser()
+    parser.feed(page)
+    results, seen = [], set()
+    for item in parser.items:
+        if item["link"] in seen:
+            continue
+        seen.add(item["link"])
+        results.append({
+            "title": item["title"],
+            "description": "",
+            "link": item["link"],
+            "date": "",
+            "source": "Studio Nieuwkoop",
+            "region": "Groene Hart",
+        })
+    return results
+
 POLICE_FEEDS = [
     {"name": "Aalsmeer", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/aalsmeer.xml", "region": "Politie 112"},
     {"name": "Amstelveen", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/amstelveen.xml", "region": "Politie 112"},
@@ -180,6 +234,10 @@ def main():
             items.extend(fetch(feed))
         except Exception as exc:
             errors.append(f'{feed["name"]}: {type(exc).__name__}')
+    try:
+        items.extend(fetch_studio_nieuwkoop())
+    except Exception as exc:
+        errors.append(f"Studio Nieuwkoop: {type(exc).__name__}: {str(exc)[:120]}")
     sirenes_items, sirenes_errors = [], []
     for gemeente in SIRENES_GEMEENTEN:
         try:
@@ -218,6 +276,7 @@ def main():
     items = [
         item for item in items
         if item["region"] not in ("Amstelland", "Groene Hart")
+        or item["source"] == "Studio Nieuwkoop"
         or (timestamp(item) > 0 and timestamp(item) >= cutoff)
     ]
     items.sort(key=timestamp, reverse=True)
