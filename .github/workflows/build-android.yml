@@ -26,7 +26,7 @@ jobs:
       - name: Publiceer APK als GitHub-release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: android-v1.0.1
-          name: Regioteletekst Android 1.0.1
+          tag_name: android-v1.0.2
+          name: Regioteletekst Android 1.0.2
           make_latest: true
           files: app/build/outputs/apk/debug/app-debug.apk
