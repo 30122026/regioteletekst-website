@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:47:58.562127+00:00",
+  "updated": "2027-01-01T18:57:01.484678+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -1625,7 +1625,7 @@
   "sirenes_errors": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: URLError"
+    "RTV Midden Holland: ParseError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError: HTTP Error 403: Forbidden",
