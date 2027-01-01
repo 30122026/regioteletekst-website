@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:15:35.435500+00:00",
+  "updated": "2027-01-01T15:56:50.042780+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -144,30 +144,6 @@
       "date": "2026-12-18T16:39:00+00:00",
       "source": "Studio Alphen",
       "region": "Groene Hart"
-    },
-    {
-      "title": "Meer dan 90 ondernemers in Uithoorn voorgelicht over criminaliteit | Rick FM",
-      "description": "Meer dan 90 ondernemers in Uithoorn hebben bezoek gekregen van adviseurs van het Platform Veilig Ondernemen (PVO). Tijdens de gesprekken kregen zij tips om criminaliteit en ondermijning te herkennen en te voorkomen. De gemeente wil hiermee voorkomen dat criminelen misbruik maken van bedrijfspanden. ",
-      "link": "https://www.rickfm.nl/meer-dan-90-ondernemers-in-uithoorn-voorgelicht-over-criminaliteit/nieuws/item?1197946",
-      "date": "2026-12-18T16:54:18+01:00",
-      "source": "Rick FM",
-      "region": "Amstelland"
-    },
-    {
-      "title": "Oudste inwoner van Uithoorn viert 105e verjaardag | Rick FM",
-      "description": "Een bijzondere mijlpaal voor Bertie Best-Berg. Met haar 105 jaar is zij de oudste inwoner van de gemeente Uithoorn. Ter gelegenheid van haar verjaardag op dinsdag 15 december kreeg zij bezoek van burgemeester Pieter Heiliegers. Voor de vijfde keer op rij kwam hij persoonlijk langs om haar te felicit",
-      "link": "https://www.rickfm.nl/oudste-inwoner-van-uithoorn-viert-105e-verjaardag/nieuws/item?1197945",
-      "date": "2026-12-18T16:51:15+01:00",
-      "source": "Rick FM",
-      "region": "Amstelland"
-    },
-    {
-      "title": "Alphense garageboxen gecontroleerd op illegaal vuurwerk, maar niets gevonden",
-      "description": "Bij een gezamenlijke controle van de gemeente, politie en woningcorporatie Woonforte is geen illegaal vuurwerk aangetroffen. Op woensdag 16 december werden onaangekondigd verschillende garage- en opslagboxen in Alphen aan den Rijn gecontroleerd.",
-      "link": "https://www.studioalphen.nl/nieuws/alphense-garageboxen-gecontroleerd-op-illegaal-vuurwerk-maar-niets-gevonden/",
-      "date": "2026-12-18T15:43:00+00:00",
-      "source": "Studio Alphen",
-      "region": "Groene Hart"
     }
   ],
   "police_items": [
@@ -245,6 +221,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16161",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-rxvju8",
+      "date": "2027-01-01T15:39:58+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Spoedrit ambulance · Prins Bernhardlaan 1421, Uithoorn",
       "description": "Spoedrit ambulance · Prins Bernhardlaan 1421, Uithoorn — A1 13177 Prins Bernhardlaan 1421 Uithoorn 296",
@@ -1108,14 +1092,6 @@
       "date": "2027-01-01T00:56:50+00:00",
       "source": "Sirenes.app",
       "city": "Kaag en Braassem"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16160",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-btfl2s",
-      "date": "2027-01-01T00:37:22+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
     },
     {
       "title": "Brandweer-uitruk · Hugo de Vriesstraat, Aalsmeer",
