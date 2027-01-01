@@ -57,7 +57,7 @@ class DeKwakelParser(HTMLParser):
             return
         attrs = dict(attrs)
         href = attrs.get("href", "")
-        if re.match(r"^https?://de-kwakel\\.com/nieuws/\\d+/[^?#]+/?$", href) or re.match(r"^/nieuws/\\d+/[^?#]+/?$", href):
+        if re.match(r"^https?://de-kwakel\.com/nieuws/\d+/[^?#]+/?$", href) or re.match(r"^/nieuws/\d+/[^?#]+/?$", href):
             self.current = {"link": href if href.startswith("http") else "https://de-kwakel.com" + href, "title": ""}
 
     def handle_endtag(self, tag):
