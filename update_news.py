@@ -12,6 +12,7 @@ FEEDS = [
     {"name": "Studio Alphen", "url": "https://www.studioalphen.nl/rss/", "region": "Groene Hart"},
     {"name": "Groene Hart Koerier", "url": "https://www.groenehartkoerier.nl/feed/", "region": "Groene Hart"},
     {"name": "RTV Midden Holland", "url": "https://rtvmiddenholland.nl/feed/", "region": "Groene Hart"},
+    {"name": "Omroep West", "url": "https://www.omroepwest.nl/rss/index.xml", "region": "Groene Hart"},
 ]
 POLICE_FEEDS = [
     {"name": "Aalsmeer", "url": "https://rss.politie.nl/rss/ab/gemeenten/noord-holland/aalsmeer.xml", "region": "Politie 112"},
