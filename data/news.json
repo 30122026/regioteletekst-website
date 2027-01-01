@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:29:00.009270+00:00",
+  "updated": "2027-01-01T16:35:21.095309+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -221,6 +221,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Augusta de Witlaan 1187, Amstelveen",
+      "description": "Spoedrit ambulance · Augusta de Witlaan 1187, Amstelveen — A1 13180 Augusta de Witlaan 1187 Amstelveen 324",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-augusta-de-witlaan-amstelveen-qmgegd",
+      "date": "2027-01-01T16:33:25+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Spoedrit ambulance · Praam 1186, Amstelveen",
       "description": "Spoedrit ambulance · Praam 1186, Amstelveen — A1 13178 Praam 1186 Amstelveen 317",
@@ -1412,14 +1420,6 @@
       "date": "2026-12-31T11:53:14+00:00",
       "source": "Sirenes.app",
       "city": "Nieuwkoop"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Sportlaan 1421, Uithoorn",
-      "description": "Ambulance zo spoedig mogelijk · Sportlaan 1421, Uithoorn — A2 13341 Sportlaan 1421 Uithoorn 128601",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-sportlaan-uithoorn-rtuais",
-      "date": "2026-12-31T11:09:44+00:00",
-      "source": "Sirenes.app",
-      "city": "Uithoorn"
     }
   ],
   "sirenes_errors": [],
