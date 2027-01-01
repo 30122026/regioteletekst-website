@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:07:27.505702+00:00",
+  "updated": "2027-01-01T13:13:37.572028+00:00",
   "items": [
     {
       "title": "Nieuw wandelboekje neemt wandelaars mee door buitengebied",
@@ -1449,7 +1449,7 @@
   "sirenes_errors": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: ParseError"
+    "RTV Midden Holland: URLError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError: HTTP Error 403: Forbidden",
