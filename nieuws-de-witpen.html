@@ -7,8 +7,8 @@
 *{box-sizing:border-box}body{margin:0;padding:16px;background:#111;color:#fff;font:16px Consolas,"Courier New",monospace}.page{max-width:850px;margin:auto;background:#000;border:5px solid #444}.top,.foot{background:#ddd;color:#000;padding:9px 14px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:bold}.brand{background:#2455ff;padding:16px}.brand b{font-size:clamp(26px,5vw,40px)}main{padding:18px}h1{color:#ffeb00;font-size:clamp(23px,4vw,32px)}h2{color:#ffeb00;font-size:19px;margin-top:24px}.cyan{color:#00e5ff;font-weight:bold}.intro{line-height:1.6}.facts{border:1px solid #666;padding:12px;line-height:1.6}.facts p{margin:6px 0}article p{line-height:1.65;margin:14px 0}.quote{color:#eee}.back{display:inline-block;background:#222;border:1px solid #00e5ff;padding:9px 12px;color:#00e5ff;text-decoration:none;font-weight:bold;margin:8px 0 18px}.foot a{color:#00e5ff}
 </style></head>
 <body><div class="page">
-<div class="top"><span>REGIOTELETEKST</span><span>PAGINA 808</span></div>
-<header class="brand"><b>VOLLEDIG NIEUWS</b></header>
+<div class="top"><span>REGIOTELETEKST</span><span id="headerDate"></span></div>
+<header class="brand"><b>PV DE WITPEN NIEUWS</b></header>
 <main>
 <div class="cyan">DUIVENSPORT · NIEUWVEEN</div>
 <h1>Postduivenvereniging De Witpen</h1>
@@ -30,4 +30,4 @@
 </article>
 <a class="back" href="voetbal.html">← TERUG NAAR PAGINA 800 / 808</a>
 </main><div class="foot"><span>808 DUIVENSPORT</span><span><a href="voetbal.html">TERUG</a></span></div>
-</div></body></html>
+</div><script>document.getElementById("headerDate").textContent=new Date().toLocaleDateString("nl-NL",{day:"2-digit",month:"2-digit",year:"numeric"});</script></body></html>
