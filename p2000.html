@@ -11,7 +11,7 @@
 <div class="status"><div><b id="state">Meldingen ophalen…</b><div class="small" id="updated">Een moment geduld</div></div><button id="refresh" onclick="load()">↻ VERVERSEN</button></div>
 <div id="items">Laden…</div>
 <p class="notice">P2000-berichten kunnen onvolledig zijn en zijn geen officiële bevestiging van een incident. Dit overzicht is geen vervanging voor 112 of NL-Alert. Gebruik 112 alleen bij spoed.</p>
-<p class="small">Bron: <a href="https://p2000.network/" target="_blank" rel="noopener">P2000.network</a> · Automatisch bijgewerkt bij openen en iedere minuut.</p>
+<p class="small">Bron: <a href="https://p2000.network/" target="_blank" rel="noopener">P2000.network</a> · Automatisch bijgewerkt bij openen en iedere 10 seconden.</p>
 </main><div class="foot"><span>103 P2000 REGIO</span><span><a class="back" href="index.html">TERUG NAAR HOOFDPAGINA</a></span></div><div class="contact"><b>CONTACT</b><br>Vragen, opmerkingen of tips? Mail ons gerust.<br><a href="mailto:vandrielstraat@proton.me">vandrielstraat@proton.me</a></div></div>
 <script src="https://js.pusher.com/8.4.0/pusher.min.js"></script>
 <script>
@@ -68,7 +68,7 @@ async function load(){
  document.getElementById("state").textContent="Actuele meldingen ophalen…";
  try{
   const regions=["Amsterdam-Amstelland","Hollands Midden","Utrecht"];
-  const requests=[...regions.map(region=>({"filter[region]":region,per_page:"200"})),...knownCities.map(city=>({"filter[search]":city,per_page:"100"}))];
+  const requests=regions.map(region=>({"filter[region]":region,per_page:"200"}));
   const batches=await Promise.all(requests.map(async params=>{
    const u="https://p2000.network/api/p2000-messages?"+new URLSearchParams(params);
    const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw Error("Bron tijdelijk niet bereikbaar");
@@ -86,19 +86,7 @@ async function load(){
   document.getElementById("updated").textContent="Probeer het later opnieuw.";
  }finally{b.disabled=false;}
 }
-function startLive(){
- if(typeof Pusher==="undefined"){document.getElementById("updated").textContent+=" · liveverbinding niet geladen";return;}
- const client=new Pusher("p2000live",{cluster:"mt1",wsHost:"p2000.network",wsPort:443,wssPort:443,forceTLS:true,enabledTransports:["ws","wss"]});
- const channel=client.subscribe("p2000-messages");
- channel.bind("App\\Events\\P2000Message\\Created",event=>{
-  const msg=event?.message||event?.data?.message||event?.data||event;
-  addMessage(msg,true);
-  document.getElementById("updated").textContent="Live bijgewerkt: "+new Date().toLocaleTimeString("nl-NL");
- });
- channel.bind("pusher:subscription_succeeded",()=>{document.getElementById("updated").textContent="Liveverbinding actief · "+new Date().toLocaleTimeString("nl-NL");});
- channel.bind("pusher:subscription_error",()=>{document.getElementById("updated").textContent="Liveverbinding tijdelijk niet beschikbaar; opnieuw verbinden…";});
- client.connection.bind("error",()=>{document.getElementById("updated").textContent="Verbinding wordt hersteld…";});
-}
-load().then(startLive);
+load();
+setInterval(load,10000);
 setInterval(load,300000);
 </script></body></html>
