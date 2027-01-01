@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:17:37.194755+00:00",
+  "updated": "2027-01-01T16:29:00.009270+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -221,6 +221,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Praam 1186, Amstelveen",
+      "description": "Spoedrit ambulance · Praam 1186, Amstelveen — A1 13178 Praam 1186 Amstelveen 317",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-praam-amstelveen-pm6dgb",
+      "date": "2027-01-01T16:21:05+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Spoedrit ambulance · Krakeend 1423, Uithoorn",
       "description": "Spoedrit ambulance · Krakeend 1423, Uithoorn — A1 13177 Krakeend 1423 Uithoorn 316",
@@ -1410,14 +1418,6 @@
       "description": "Ambulance zo spoedig mogelijk · Sportlaan 1421, Uithoorn — A2 13341 Sportlaan 1421 Uithoorn 128601",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-sportlaan-uithoorn-rtuais",
       "date": "2026-12-31T11:09:44+00:00",
-      "source": "Sirenes.app",
-      "city": "Uithoorn"
-    },
-    {
-      "title": "Ambulance met grootst mogelijke spoed · Karel Doormanlaan, Uithoorn",
-      "description": "Ambulance met grootst mogelijke spoed · Karel Doormanlaan, Uithoorn — A0 (AED) 13177 Karel Doormanlaan 1421 Uithoorn 128600",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-karel-doormanlaan-uithoorn-o6q1sy",
-      "date": "2026-12-31T11:03:11+00:00",
       "source": "Sirenes.app",
       "city": "Uithoorn"
     }
