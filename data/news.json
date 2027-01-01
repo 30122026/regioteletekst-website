@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:42:00.812016+00:00",
+  "updated": "2027-01-01T19:45:29.580626+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -368,6 +368,14 @@
       "description": "Tijdens oud en nieuw zijn hulpdiensten dertig keer in actie gekomen in de gemeente Alphen aan den Rijn. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192852/30-incidenten-tijdens-oud-en-nieuw-in-alphen-aan-den-rijn-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:15:35+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
+      "title": "Woningen ontruimd na vuurwerkvondst, ook 650 kilo gevonden bij verkeerscontrole",
+      "description": "In Katwijk zijn meerdere woningen ontruimd na het aantreffen van een berg vuurwerk en een zelfgemaakte bom. Ook bij een verkeerscontrole in Bodegraven was het raak. Er werden tweehonderd voertuigen gecontroleerd, meldt de politie donderdag. In totaal werd 650 kilo vuurwerk onderschept.",
+      "link": "https://www.omroepwest.nl/112/5193030/woningen-ontruimd-na-vuurwerkvondst-ook-650-kilo-gevonden-bij-verkeerscontrole",
+      "date": "2026-12-31T14:41:29+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
@@ -1649,7 +1657,7 @@
   "sirenes_errors": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: URLError"
+    "RTV Midden Holland: ParseError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError: HTTP Error 403: Forbidden",
