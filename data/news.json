@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:31:46.321528+00:00",
+  "updated": "2027-01-01T12:38:06.792659+00:00",
   "items": [
     {
       "title": "Nieuw wandelboekje neemt wandelaars mee door buitengebied",
@@ -171,6 +171,1209 @@
     }
   ],
   "police_items": [],
+  "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Wilhelminaplein 1182, Amstelveen",
+      "description": "Spoedrit ambulance · Wilhelminaplein 1182, Amstelveen — A1 13175 Wilhelminaplein 1182 Amstelveen 246",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-wilhelminaplein-amstelveen-a8jd8d",
+      "date": "2027-01-01T12:13:55+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Wederikstraat, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Wederikstraat, Alphen aan den Rijn — A2 Wederikstraat ALPHRN : 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-wederikstraat-alphen-aan-den-rijn-8v9mv3",
+      "date": "2027-01-01T11:59:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer met spoed · Koolwitjestraat, Aalsmeer",
+      "description": "Brandweer met spoed · Koolwitjestraat, Aalsmeer — P 1 BAD-02 Ass. Ambu (afhijsen) Koolwitjestraat Aalsmeer 135151 135231",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-koolwitjestraat-aalsmeer-5ew2ej",
+      "date": "2027-01-01T11:43:44+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Spoedrit ambulance · Zuideinde, Roelofarendsveen",
+      "description": "Spoedrit ambulance · Zuideinde, Roelofarendsveen — A1 Zuideinde ROELVN : 16175",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-zuideinde-roelofarendsveen-4knstp",
+      "date": "2027-01-01T11:41:50+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Spoedrit ambulance · Koolwitjestraat 1432, Aalsmeer",
+      "description": "Spoedrit ambulance · Koolwitjestraat 1432, Aalsmeer — A1 13176 Koolwitjestraat 1432 Aalsmeer 225",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-koolwitjestraat-aalsmeer-w9ljtt",
+      "date": "2027-01-01T11:22:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Ambulance · Hefbrug, Alphen aan den Rijn",
+      "description": "Ambulance · Hefbrug, Alphen aan den Rijn — Passage Ambulance Hefbrug Gouwesluis Alphen",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-hefbrug-alphen-aan-den-rijn-thpiw3",
+      "date": "2027-01-01T11:21:31+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Ursulaplein, Nieuwveen",
+      "description": "Ambulance zo spoedig mogelijk · Ursulaplein, Nieuwveen — A2 IdB Ursula Ursulaplein NWVEEN Directe inzet 16162",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-ursulaplein-nieuwveen-tz18lo",
+      "date": "2027-01-01T11:18:43+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Spoedrit ambulance · Clingendael 1187, Amstelveen",
+      "description": "Spoedrit ambulance · Clingendael 1187, Amstelveen — A1 13111 Clingendael 1187 Amstelveen 222",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-clingendael-amstelveen-0amkzb",
+      "date": "2027-01-01T11:04:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Marktplein 1421, Uithoorn",
+      "description": "Spoedrit ambulance · Marktplein 1421, Uithoorn — A1 13174 Marktplein 1421 Uithoorn 221",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-marktplein-uithoorn-t4ozyj",
+      "date": "2027-01-01T10:56:42+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Rosmolen, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Rosmolen, Alphen aan den Rijn — A2 Rosmolen ALPHRN : 16165",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-rosmolen-alphen-aan-den-rijn-rzkbzf",
+      "date": "2027-01-01T10:45:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Runmoolen 1181, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Runmoolen 1181, Amstelveen — A2 13204 Runmoolen 1181 Amstelveen 215",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-runmoolen-amstelveen-tv5q9k",
+      "date": "2027-01-01T10:44:07+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Runmoolen 1181, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Runmoolen 1181, Amstelveen — A2 (DIA) 13343 Runmoolen 1181 Amstelveen 212",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-runmoolen-amstelveen-ppeucy",
+      "date": "2027-01-01T10:41:07+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Geplande ambulancezorg · De Verbinding, Nieuwkoop",
+      "description": "Geplande ambulancezorg · De Verbinding, Nieuwkoop — B2 WIJdezorg De Verbinding NWKOOP : 16283",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-de-verbinding-nieuwkoop-k5ssbq",
+      "date": "2027-01-01T10:33:18+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Brandweer-uitruk · Herculesstraat, Alphen aan den Rijn",
+      "description": "Brandweer-uitruk · Herculesstraat, Alphen aan den Rijn — P 2 BDH-06 BR container (Ondergronds) Herculesstraat Alphen aan den Rijn 162233",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-herculesstraat-alphen-aan-den-rijn-k6vw0z",
+      "date": "2027-01-01T10:32:09+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Nobelhof 1433, Kudelstaart",
+      "description": "Spoedrit ambulance · Nobelhof 1433, Kudelstaart — A1 13175 Nobelhof 1433 Kudelstaart 207",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-nobelhof-kudelstaart-my9xv2",
+      "date": "2027-01-01T10:16:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Hortensialaan 1431, Aalsmeer",
+      "description": "Ambulance zo spoedig mogelijk · Hortensialaan 1431, Aalsmeer — A2 13176 Hortensialaan 1431 Aalsmeer 206",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-hortensialaan-aalsmeer-pxtqx3",
+      "date": "2027-01-01T10:12:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Doorweg 1182, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Doorweg 1182, Amstelveen — A2 13174 Doorweg 1182 Amstelveen 205",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-doorweg-amstelveen-pnu584",
+      "date": "2027-01-01T10:12:10+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn — A1 Jan Nieuwenhuijzenstraat ALPHRN : 16386",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-jan-nieuwenhuijzenstraat-alphen-aan-den-rijn-ezywxe",
+      "date": "2027-01-01T10:00:46+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Mijdrecht",
+      "description": "Spoedrit ambulance · Mijdrecht — A1 Mijdrecht 257",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-mijdrecht-ie2tbr",
+      "date": "2027-01-01T09:56:29+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16175",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-43bbyl",
+      "date": "2027-01-01T09:39:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Mijdrecht",
+      "description": "Spoedrit ambulance · Mijdrecht — A1 Mijdrecht 248",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-mijdrecht-1l8lpw",
+      "date": "2027-01-01T09:35:55+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Brandweer-uitruk · Veldlaan, Boskoop",
+      "description": "Brandweer-uitruk · Veldlaan, Boskoop — P 2 BDH-03 Ass. Ambu (afhijsen) Veldlaan Boskoop 169252 162234",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-veldlaan-boskoop-4aatzb",
+      "date": "2027-01-01T09:32:31+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance · Hefbrug, Boskoop",
+      "description": "Ambulance · Hefbrug, Boskoop — Graag Hefbrug Boskoop vrij houden.",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-hefbrug-boskoop-40b8ac",
+      "date": "2027-01-01T09:32:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Euromarkt, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Euromarkt, Alphen aan den Rijn — A1 Euromarkt ALPHRN : 16172",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-euromarkt-alphen-aan-den-rijn-3gf6ed",
+      "date": "2027-01-01T09:32:12+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Boterbloemweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Boterbloemweg, Alphen aan den Rijn — A2 Boterbloemweg ALPHRN : 16166",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-boterbloemweg-alphen-aan-den-rijn-zmterg",
+      "date": "2027-01-01T09:28:59+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Veldlaan, Boskoop",
+      "description": "Spoedrit ambulance · Veldlaan, Boskoop — A1 Veldlaan BOSKP : 16162",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-veldlaan-boskoop-53lba1",
+      "date": "2027-01-01T09:04:25+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen",
+      "description": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen — A1 13175 Laan van de Helende Meesters 1186 Amstelveen 196",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-laan-van-de-helende-meesters-amstelveen-8fmuln",
+      "date": "2027-01-01T08:57:39+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Fideliolaan 1183, Amstelveen",
+      "description": "Spoedrit ambulance · Fideliolaan 1183, Amstelveen — A1 13176 Fideliolaan 1183 Amstelveen 192",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-fideliolaan-amstelveen-yqq9zs",
+      "date": "2027-01-01T08:42:09+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Fideliolaan 1183, Amstelveen",
+      "description": "Spoedrit ambulance · Fideliolaan 1183, Amstelveen — A1 13178 Fideliolaan 1183 Amstelveen 190",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-fideliolaan-amstelveen-uih9ik",
+      "date": "2027-01-01T08:39:27+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Uranusstraat, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Uranusstraat, Alphen aan den Rijn — A1 Serviceflat Driehoorne Uranusstraat ALPHRN : 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-uranusstraat-alphen-aan-den-rijn-u8hntl",
+      "date": "2027-01-01T08:39:01+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen",
+      "description": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen — A2 Ambulancepost Nieuwveen Schoterhoek NWVEEN VWS 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-schoterhoek-nieuwveen-w6i16d",
+      "date": "2027-01-01T08:35:03+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Venusstraat, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Venusstraat, Alphen aan den Rijn — A2 Venusstraat ALPHRN : 16371",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-venusstraat-alphen-aan-den-rijn-oq87o5",
+      "date": "2027-01-01T07:14:50+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vinkeveen",
+      "description": "Ambulance zo spoedig mogelijk · Vinkeveen — A2 Vinkeveen 178",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vinkeveen-pa7f23",
+      "date": "2027-01-01T07:14:29+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Lauwers, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Lauwers, Alphen aan den Rijn — A2 Lauwers ALPHRN : 16162",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-lauwers-alphen-aan-den-rijn-u6w9uz",
+      "date": "2027-01-01T07:00:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Wp Speelmanweg, Nieuwveen",
+      "description": "Spoedrit ambulance · Wp Speelmanweg, Nieuwveen — A1 W.P. Speelmanweg NWVEEN : 16165",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-wp-speelmanweg-nieuwveen-rcl9um",
+      "date": "2027-01-01T06:52:25+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Spoedrit ambulance · Klompenmaker, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Klompenmaker, Alphen aan den Rijn — A1 Klompenmaker ALPHRN : 16166",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-klompenmaker-alphen-aan-den-rijn-qkrzcf",
+      "date": "2027-01-01T06:36:11+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Galjoen 1186, Amstelveen",
+      "description": "Spoedrit ambulance · Galjoen 1186, Amstelveen — A1 13175 Galjoen 1186 Amstelveen 160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-galjoen-amstelveen-knbnsr",
+      "date": "2027-01-01T06:20:54+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Amberlaan 1185, Amstelveen",
+      "description": "Spoedrit ambulance · Amberlaan 1185, Amstelveen — A1 13176 Amberlaan 1185 Amstelveen 152",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-amberlaan-amstelveen-o6hbqg",
+      "date": "2027-01-01T05:36:03+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Pastoor Roozenlaan 1187, Amstelveen",
+      "description": "Spoedrit ambulance · Pastoor Roozenlaan 1187, Amstelveen — A1 13102 Pastoor Roozenlaan 1187 Amstelveen 125",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-pastoor-roozenlaan-amstelveen-ev2k9q",
+      "date": "2027-01-01T04:27:26+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Brandweer met spoed · Pastoor Roozenlaan, Amstelveen",
+      "description": "Brandweer met spoed · Pastoor Roozenlaan, Amstelveen — P 1 BAD-02 Ass. Ambu (afhijsen) Pastoor Roozenlaan Amstelveen 135151 135131",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-pastoor-roozenlaan-amstelveen-cvvxpq",
+      "date": "2027-01-01T04:27:11+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Jm Halkesstraat, Ter Aar",
+      "description": "Ambulance zo spoedig mogelijk · Jm Halkesstraat, Ter Aar — A2 J.M. Halkesstraat TRAAR : 16171",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-jm-halkesstraat-ter-aar-e7la3w",
+      "date": "2027-01-01T04:12:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Brandweer met spoed · Voorofscheweg, Boskoop",
+      "description": "Brandweer met spoed · Voorofscheweg, Boskoop — P 1 BDH-07 BR wegvervoer (kw 500) (Auto) Voorofscheweg Boskoop 162260",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-voorofscheweg-boskoop-jbsbcc",
+      "date": "2027-01-01T04:05:11+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance · Hefbrug, Boskoop",
+      "description": "Ambulance · Hefbrug, Boskoop — Graag Hefbrug Boskoop vrij houden.",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-hefbrug-boskoop-jlrx1b",
+      "date": "2027-01-01T04:05:09+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Pastoor Roozenlaan 1187, Amstelveen",
+      "description": "Spoedrit ambulance · Pastoor Roozenlaan 1187, Amstelveen — A1 13104 Pastoor Roozenlaan 1187 Amstelveen 116",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-pastoor-roozenlaan-amstelveen-irpygf",
+      "date": "2027-01-01T04:01:33+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · N207, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · N207, Alphen aan den Rijn — A2 N207 Re - Herenweg 39,5 ALPHRN : 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-n207-alphen-aan-den-rijn-l1abha",
+      "date": "2027-01-01T03:59:14+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer met spoed · Voorofscheweg, Boskoop",
+      "description": "Brandweer met spoed · Voorofscheweg, Boskoop — P 1 BDH-07 BR wegvervoer (Auto) Voorofscheweg Boskoop 162234",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-voorofscheweg-boskoop-lb9x69",
+      "date": "2027-01-01T03:58:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance · Hefbrug, Boskoop",
+      "description": "Ambulance · Hefbrug, Boskoop — Graag Hefbrug Boskoop vrij houden.",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-hefbrug-boskoop-khb43c",
+      "date": "2027-01-01T03:58:26+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Dr Plesmansingel, Amstelveen",
+      "description": "Spoedrit ambulance · Dr Plesmansingel, Amstelveen — A1 13178 Dr. Plesmansingel 1185 Amstelveen 115",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-dr-plesmansingel-amstelveen-lb6roa",
+      "date": "2027-01-01T03:57:33+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Politie · N207, Alphen aan den Rijn",
+      "description": "Politie · N207, Alphen aan den Rijn — Prio 1 N207 Re - Herenweg 39,5 ALPHRN Ongeval wegvervoer letsel",
+      "link": "https://sirenes.app/incident/2027-01-01-politie-n207-alphen-aan-den-rijn-i6nnd8",
+      "date": "2027-01-01T03:55:45+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Meteoorlaan, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Meteoorlaan, Alphen aan den Rijn — A1 AZLDP (14) HAP De LIMES (Alphen) Meteoorlaan ALPHRN : 16165",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-meteoorlaan-alphen-aan-den-rijn-iqjp97",
+      "date": "2027-01-01T03:53:07+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Westwijkstraat 1187, Amstelveen",
+      "description": "Spoedrit ambulance · Westwijkstraat 1187, Amstelveen — A1 (DIA) 13177 Westwijkstraat 1187 Amstelveen 108",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-westwijkstraat-amstelveen-k7enwc",
+      "date": "2027-01-01T03:40:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Politie · A4, Rijpwetering",
+      "description": "Politie · A4, Rijpwetering — Prio 3 A4 Re 24,5 RIJPWT Wegverkeer verkeersstremming (soort stremming: pechgeval)",
+      "link": "https://sirenes.app/incident/2027-01-01-politie-a4-rijpwetering-cv8cxc",
+      "date": "2027-01-01T03:27:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Bors van Waverenstraat, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Bors van Waverenstraat, Amstelveen — A2 13178 Bors van Waverenstraat 1181 Amstelveen 103",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-bors-van-waverenstraat-amstelveen-f38bz3",
+      "date": "2027-01-01T03:24:05+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Mozartlaan, Nieuwkoop",
+      "description": "Ambulance zo spoedig mogelijk · Mozartlaan, Nieuwkoop — A2 Mozartlaan NWKOOP : 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-mozartlaan-nieuwkoop-cj035o",
+      "date": "2027-01-01T03:19:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn — A2 Alle Hens Julianastraat ALPHRN Directe inzet 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-julianastraat-alphen-aan-den-rijn-z3nokm",
+      "date": "2027-01-01T03:07:54+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Marketentster 1188, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Marketentster 1188, Amstelveen — A2 13177 Marketentster 1188 Amstelveen 94",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-marketentster-amstelveen-375wej",
+      "date": "2027-01-01T03:03:01+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Brandweer-uitruk · Stommeerweg, Aalsmeer",
+      "description": "Brandweer-uitruk · Stommeerweg, Aalsmeer — P 2 BR berm/bosschage (heg en boom) Stommeerweg Aalsmeer 135231",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-stommeerweg-aalsmeer-ukjnqk",
+      "date": "2027-01-01T02:41:39+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Jacob Obrechtweg 1421, Uithoorn",
+      "description": "Ambulance zo spoedig mogelijk · Jacob Obrechtweg 1421, Uithoorn — A2 13177 Jacob Obrechtweg 1421 Uithoorn 89",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-jacob-obrechtweg-uithoorn-t6ihrq",
+      "date": "2027-01-01T02:37:52+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Korenmolen, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Korenmolen, Alphen aan den Rijn — A2 Korenmolen ALPHRN Directe inzet 16170",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-korenmolen-alphen-aan-den-rijn-x4llk1",
+      "date": "2027-01-01T02:36:28+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Havixhorst, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Havixhorst, Alphen aan den Rijn — A1 Havixhorst ALPHRN : 16170",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-havixhorst-alphen-aan-den-rijn-adnxzq",
+      "date": "2027-01-01T02:21:03+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Grijpensteinstraat, Alphen aan den Rijn",
+      "description": "Brandweer-uitruk · Grijpensteinstraat, Alphen aan den Rijn — P 2 BDH-19 BR afval De Ruijterstraat Grijpensteinstraat Alphen aan den Rijn 162233",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-grijpensteinstraat-alphen-aan-den-rijn-9fyx79",
+      "date": "2027-01-01T02:15:33+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16170",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-b3ek9g",
+      "date": "2027-01-01T02:07:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Fuutstraat, Nieuwkoop",
+      "description": "Ambulance zo spoedig mogelijk · Fuutstraat, Nieuwkoop — A2 Fuutstraat NWKOOP Directe inzet 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-fuutstraat-nieuwkoop-4sechf",
+      "date": "2027-01-01T02:04:02+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Spoedrit ambulance · Klaasje Zevensterstraat 1183, Amstelveen",
+      "description": "Spoedrit ambulance · Klaasje Zevensterstraat 1183, Amstelveen — A1 13177 Klaasje Zevensterstraat 1183 Amstelveen 80",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-klaasje-zevensterstraat-amstelveen-63fes0",
+      "date": "2027-01-01T01:58:46+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Boeier, Oude Wetering",
+      "description": "Ambulance zo spoedig mogelijk · Boeier, Oude Wetering — A2 Boeier OUDWET : 16172",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-boeier-oude-wetering-f8slyz",
+      "date": "2027-01-01T01:57:01+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Boeier, Oude Wetering",
+      "description": "Ambulance zo spoedig mogelijk · Boeier, Oude Wetering — A2 Boeier OUDWET : 16171",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-boeier-oude-wetering-jr1856",
+      "date": "2027-01-01T01:54:01+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Klompenmaker, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Klompenmaker, Alphen aan den Rijn — A2 Klompenmaker ALPHRN Directe inzet 16165",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-klompenmaker-alphen-aan-den-rijn-eye6oc",
+      "date": "2027-01-01T01:48:16+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16172",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-czsopy",
+      "date": "2027-01-01T01:44:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Joseph Haydnlaan, Hazerswoude-Rijndijk",
+      "description": "Ambulance zo spoedig mogelijk · Joseph Haydnlaan, Hazerswoude-Rijndijk — A2 Joseph Haydnlaan HAZRDK Directe inzet 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-joseph-haydnlaan-hazerswoude-rijndijk-gohbew",
+      "date": "2027-01-01T01:42:47+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn",
+      "description": "Brandweer-uitruk · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn — P 2 BDH-10 BR buiten Jan Nieuwenhuijzenstraat Goeman Borgesiusstraat Alphen aan den Rijn 162232",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-jan-nieuwenhuijzenstraat-alphen-aan-den-rijn-8qrf2u",
+      "date": "2027-01-01T01:41:08+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Prins Bernhardlaan, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Prins Bernhardlaan, Alphen aan den Rijn — A1 Prins Bernhardlaan Anna van Burenlaan ALPHRN : 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-prins-bernhardlaan-alphen-aan-den-rijn-u5iai9",
+      "date": "2027-01-01T01:28:17+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn — A2 Prins Bernhardlaan Anna van Burenlaan ALPHRN Directe inzet 16155",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-prins-bernhardlaan-alphen-aan-den-rijn-u5f50a",
+      "date": "2027-01-01T01:25:52+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Meander, Amstelveen",
+      "description": "Brandweer-uitruk · Meander, Amstelveen — P 2 BR container (Ondergronds) Meander Amstelveen 135131",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-meander-amstelveen-s0lkmq",
+      "date": "2027-01-01T01:23:39+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16155",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-tf1k78",
+      "date": "2027-01-01T01:18:46+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Secretaris Runsinkbrink, Benthuizen",
+      "description": "Brandweer-uitruk · Secretaris Runsinkbrink, Benthuizen — P 2 BDH-19 BR afval Dorpsstraat Secretaris Runsinkbrink Benthuizen 162236",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-secretaris-runsinkbrink-benthuizen-q336dl",
+      "date": "2027-01-01T01:18:28+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Nieuwedijk, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Nieuwedijk, Alphen aan den Rijn — A2 Nieuwedijk ALPHRN Directe inzet 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-nieuwedijk-alphen-aan-den-rijn-s10e8e",
+      "date": "2027-01-01T01:17:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Alphen aan den Rijn — A2 Grijpensteinstraat ALPHRN : 16165",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-grijpensteinstraat-alphen-aan-den-rijn-kqjrv2",
+      "date": "2027-01-01T01:15:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Clusiusstraat, Aalsmeer",
+      "description": "Brandweer-uitruk · Clusiusstraat, Aalsmeer — P 2 BR afval Clusiusstraat Aalsmeer 135231",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-clusiusstraat-aalsmeer-jn9n6r",
+      "date": "2027-01-01T01:04:12+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Spoedrit ambulance · Faunalaan, Uithoorn",
+      "description": "Spoedrit ambulance · Faunalaan, Uithoorn — A1 12163 Rit 85 Faunalaan Uithoorn",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-faunalaan-uithoorn-l17nnm",
+      "date": "2027-01-01T01:03:44+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Rijndijk, Hazerswoude-Rijndijk",
+      "description": "Ambulance zo spoedig mogelijk · Rijndijk, Hazerswoude-Rijndijk — A2 Rijndijk HAZRDK : 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-rijndijk-hazerswoude-rijndijk-ox8ed6",
+      "date": "2027-01-01T01:01:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer met spoed · Bachsingel, Alphen aan den Rijn",
+      "description": "Brandweer met spoed · Bachsingel, Alphen aan den Rijn — P 1 BDH-18 BR berm/bosschage Bachsingel Alphen aan den Rijn 162233",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-bachsingel-alphen-aan-den-rijn-2ins5e",
+      "date": "2027-01-01T01:00:16+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Aak, Oude Wetering",
+      "description": "Spoedrit ambulance · Aak, Oude Wetering — A1 Aak OUDWET : 16170",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-aak-oude-wetering-18azye",
+      "date": "2027-01-01T00:56:50+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-btfl2s",
+      "date": "2027-01-01T00:37:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Wielingen, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Wielingen, Alphen aan den Rijn — A2 Wielingen ALPHRN Directe inzet 16164",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-wielingen-alphen-aan-den-rijn-9xxcam",
+      "date": "2027-01-01T00:35:56+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn",
+      "description": "Brandweer-uitruk · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn — P 2 BDH-18 BR afval Jan Nieuwenhuijzenstraat Alphen aan den Rijn 162233",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-jan-nieuwenhuijzenstraat-alphen-aan-den-rijn-a72o1s",
+      "date": "2027-01-01T00:27:01+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Hugo de Vriesstraat, Aalsmeer",
+      "description": "Brandweer-uitruk · Hugo de Vriesstraat, Aalsmeer — P 2 BR container Hugo de Vriesstraat Aalsmeer 135231",
+      "link": "https://sirenes.app/incident/2027-01-01-brandweer-hugo-de-vriesstraat-aalsmeer-m84fj7",
+      "date": "2027-01-01T00:02:59+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Midvoordreef 1433, Kudelstaart",
+      "description": "Ambulance zo spoedig mogelijk · Midvoordreef 1433, Kudelstaart — A2 13163 Midvoordreef 1433 Kudelstaart 30",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-midvoordreef-kudelstaart-vwe9rs",
+      "date": "2026-12-31T23:59:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Brandweer-uitruk · Sportpad, Roelofarendsveen",
+      "description": "Brandweer-uitruk · Sportpad, Roelofarendsveen — P 2 BDH-16 BR buiten RKSV D.O.S.R. Sportpad Roelofarendsveen 162031",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-sportpad-roelofarendsveen-vfx55q",
+      "date": "2026-12-31T23:53:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Brandweer met spoed · Fokkemast, Uithoorn",
+      "description": "Brandweer met spoed · Fokkemast, Uithoorn — P 1 BAD-03 BR buiten (buiten) Fokkemast Uithoorn 135331",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-fokkemast-uithoorn-2cd3l6",
+      "date": "2026-12-31T23:41:02+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Brandweer met spoed · Dorpsstraat, Hazerswoude-Dorp",
+      "description": "Brandweer met spoed · Dorpsstraat, Hazerswoude-Dorp — P 1 BDH-16 BR wegvervoer (caravan) Dorpsstraat Hazerswoude-Dorp 162237",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-dorpsstraat-hazerswoude-dorp-6znhap",
+      "date": "2026-12-31T23:40:12+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Uilenstede, Amstelveen",
+      "description": "Brandweer-uitruk · Uilenstede, Amstelveen — P 2 Liftopsluiting Uilenstede Amstelveen 135131",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-uilenstede-amstelveen-6vz3iv",
+      "date": "2026-12-31T23:36:20+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn — A2 Bar Amsterdam Julianastraat ALPHRN Directe inzet 16164",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-julianastraat-alphen-aan-den-rijn-evuij6",
+      "date": "2026-12-31T22:53:45+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn",
+      "description": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn — P 2 BDH-18 BR afval (OVD-B) Goeman Borgesiusstraat Tolstraat Alphen aan den Rijn 169291",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-goeman-borgesiusstraat-alphen-aan-den-rijn-hfwy0y",
+      "date": "2026-12-31T22:27:30+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Weerdesteyn 1187, Amstelveen",
+      "description": "Spoedrit ambulance · Weerdesteyn 1187, Amstelveen — A1 13163 Weerdesteyn 1187 Amstelveen 128849",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-weerdesteyn-amstelveen-b772q7",
+      "date": "2026-12-31T22:23:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn",
+      "description": "Brandweer-uitruk · Goeman Borgesiusstraat, Alphen aan den Rijn — P 2 BDH-18 BR afval Goeman Borgesiusstraat Tolstraat Alphen aan den Rijn 162233",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-goeman-borgesiusstraat-alphen-aan-den-rijn-cit9me",
+      "date": "2026-12-31T22:21:21+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Aalhorst, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Aalhorst, Alphen aan den Rijn — A2 Aalhorst ALPHRN Directe inzet 16160",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-aalhorst-alphen-aan-den-rijn-f3sy1d",
+      "date": "2026-12-31T22:12:12+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn",
+      "description": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn — A1 13177 Ondernemingsweg 1422 Uithoorn 128845",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-ondernemingsweg-uithoorn-fns5fb",
+      "date": "2026-12-31T22:11:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Brandweer-uitruk · President Kennedylaan, Alphen aan den Rijn",
+      "description": "Brandweer-uitruk · President Kennedylaan, Alphen aan den Rijn — P 2 BDH-18 BR container President Kennedylaan Alphen aan den Rijn 162233",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-president-kennedylaan-alphen-aan-den-rijn-3rfjhc",
+      "date": "2026-12-31T22:09:30+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn",
+      "description": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn — A1 13178 Ondernemingsweg 1422 Uithoorn 128844",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-ondernemingsweg-uithoorn-41f56b",
+      "date": "2026-12-31T22:09:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen",
+      "description": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen — A2 Ambulancepost Nieuwveen Schoterhoek NWVEEN VWS 16160",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-schoterhoek-nieuwveen-4cvzcf",
+      "date": "2026-12-31T21:59:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Brandweer-uitruk · Laag Boskoop, Boskoop",
+      "description": "Brandweer-uitruk · Laag Boskoop, Boskoop — P 2 BDH-19 BR afval Laag Boskoop Boskoop 162234",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-laag-boskoop-boskoop-1hmcp1",
+      "date": "2026-12-31T21:53:57+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
+      "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13178 Zwarteweg 1431 Aalsmeer 128832",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-6y4n8u",
+      "date": "2026-12-31T21:29:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Brandweer-uitruk · Zwarte Pad, Boskoop",
+      "description": "Brandweer-uitruk · Zwarte Pad, Boskoop — P 2 BDH-19 BR afval Zwarte Pad Boskoop 162234",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-zwarte-pad-boskoop-2i4p5c",
+      "date": "2026-12-31T21:25:52+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Brandweer met spoed · Karolus, Mijdrecht",
+      "description": "Brandweer met spoed · Karolus, Mijdrecht — P 1 BMD-04 BR wegvervoer (Auto) Karolus Mijdrecht 091331",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-karolus-mijdrecht-xgs5we",
+      "date": "2026-12-31T21:11:13+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Spoedrit ambulance · Lindenlaan 1185, Amstelveen",
+      "description": "Spoedrit ambulance · Lindenlaan 1185, Amstelveen — A1 13175 Lindenlaan 1185 Amstelveen 128812",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-lindenlaan-amstelveen-j3knp9",
+      "date": "2026-12-31T20:10:57+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Lindenhof 1185, Amstelveen",
+      "description": "Spoedrit ambulance · Lindenhof 1185, Amstelveen — A1 13176 Lindenhof 1185 Amstelveen 128806",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-lindenhof-amstelveen-ji41tx",
+      "date": "2026-12-31T19:44:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Geplande hoogcomplexe ambulancezorg · Wimbledonpark 1185, Amstelveen",
+      "description": "Geplande hoogcomplexe ambulancezorg · Wimbledonpark 1185, Amstelveen — B1 13174 Wimbledonpark 1185 Amstelveen 128789",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-wimbledonpark-amstelveen-9z0wk5",
+      "date": "2026-12-31T18:44:07+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Brandweer met spoed · Hornweg, Aalsmeer",
+      "description": "Brandweer met spoed · Hornweg, Aalsmeer — P 1 Ass. Ambu (afhijsen) Hornweg Aalsmeer 135151 135231",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-hornweg-aalsmeer-babfcn",
+      "date": "2026-12-31T18:36:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Geplande ambulancezorg · Wimbledonpark 1185, Amstelveen",
+      "description": "Geplande ambulancezorg · Wimbledonpark 1185, Amstelveen — B2 13217 Wimbledonpark 1185 Amstelveen 128785",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-wimbledonpark-amstelveen-f7h3p6",
+      "date": "2026-12-31T18:25:39+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Hornweg 1432, Aalsmeer",
+      "description": "Spoedrit ambulance · Hornweg 1432, Aalsmeer — A1 13103 Hornweg 1432 Aalsmeer 128780",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-hornweg-aalsmeer-bc4n37",
+      "date": "2026-12-31T18:16:54+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Hazelaarstraat, Ter Aar",
+      "description": "Ambulance zo spoedig mogelijk · Hazelaarstraat, Ter Aar — A2 Hazelaarstraat TRAAR Directe inzet 16162",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-hazelaarstraat-ter-aar-484q2m",
+      "date": "2026-12-31T17:38:05+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Politie · A4, Rijpwetering",
+      "description": "Politie · A4, Rijpwetering — Prio 4 A4 Li 25,6 RIJPWT Wegverkeer verkeersstremming (soort stremming: pechgeval)",
+      "link": "https://sirenes.app/incident/2026-12-31-politie-a4-rijpwetering-pf4y36",
+      "date": "2026-12-31T16:46:03+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Spoedrit ambulance · Anne Frankstraat 1183, Amstelveen",
+      "description": "Spoedrit ambulance · Anne Frankstraat 1183, Amstelveen — A1 13105 Anne Frankstraat 1183 Amstelveen 128739",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-anne-frankstraat-amstelveen-g68y6f",
+      "date": "2026-12-31T16:30:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Burgemeester Haspelslaan 1181, Amstelveen",
+      "description": "Spoedrit ambulance · Burgemeester Haspelslaan 1181, Amstelveen — A1 13175 Burgemeester Haspelslaan 1181 Amstelveen 128737",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-burgemeester-haspelslaan-amstelveen-3uy2ti",
+      "date": "2026-12-31T16:15:03+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Van Heuven Goedhartlaan 1181, Amstelveen",
+      "description": "Spoedrit ambulance · Van Heuven Goedhartlaan 1181, Amstelveen — A1 13176 Van Heuven Goedhartlaan 1181 Amstelveen 128736",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-van-heuven-goedhartlaan-amstelveen-9e1uld",
+      "date": "2026-12-31T16:13:42+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
+      "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13174 Zwarteweg 1431 Aalsmeer 128730",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-a5fzag",
+      "date": "2026-12-31T15:35:03+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Spoedrit ambulance · Poldermeesterplein 1432, Aalsmeer",
+      "description": "Spoedrit ambulance · Poldermeesterplein 1432, Aalsmeer — A1 13176 Poldermeesterplein 1432 Aalsmeer 128705",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-poldermeesterplein-aalsmeer-rjo1cj",
+      "date": "2026-12-31T14:14:42+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Brandweer-uitruk · Candelastraat, Nieuwveen",
+      "description": "Brandweer-uitruk · Candelastraat, Nieuwveen — P 2 BDH-09 BR afval Candelastraat Voltstraat Nieuwveen 162130",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-candelastraat-nieuwveen-ta956q",
+      "date": "2026-12-31T14:08:46+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen",
+      "description": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen — A2 Ambulancepost Nieuwveen Schoterhoek NWVEEN VWS 16165",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-schoterhoek-nieuwveen-sq9xss",
+      "date": "2026-12-31T14:08:16+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Spoedrit ambulance · Peppelhof, Leimuiden",
+      "description": "Spoedrit ambulance · Peppelhof, Leimuiden — A1 Peppelhof LEIMDN : 16173",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-peppelhof-leimuiden-na6bds",
+      "date": "2026-12-31T14:04:10+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Stadstuinen 1181, Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Stadstuinen 1181, Amstelveen — A2 13179 Stadstuinen 1181 Amstelveen 128697",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-stadstuinen-amstelveen-sa2bd9",
+      "date": "2026-12-31T14:01:31+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen",
+      "description": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen — A1 (DIA) 13174 Laan van de Helende Meesters 1186 Amstelveen 128660",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-laan-van-de-helende-meesters-amstelveen-27j9n9",
+      "date": "2026-12-31T13:07:14+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Geplande ambulancezorg · Van der Ghiessenstraat 1181, Amstelveen",
+      "description": "Geplande ambulancezorg · Van der Ghiessenstraat 1181, Amstelveen — B2 13211 Van der Ghiessenstraat 1181 Amstelveen 128654",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-van-der-ghiessenstraat-amstelveen-p1sask",
+      "date": "2026-12-31T12:59:39+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vinkeveen",
+      "description": "Ambulance zo spoedig mogelijk · Vinkeveen — A2 Vinkeveen 215657",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-vinkeveen-l5upkz",
+      "date": "2026-12-31T12:56:57+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen",
+      "description": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen — A1 13179 Meerhuysen 1181 Amstelveen 128648",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-meerhuysen-amstelveen-rquj1z",
+      "date": "2026-12-31T12:51:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen",
+      "description": "Spoedrit ambulance · Meerhuysen 1181, Amstelveen — A1 13108 Meerhuysen 1181 Amstelveen 128641",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-meerhuysen-amstelveen-lp5mvc",
+      "date": "2026-12-31T12:42:20+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Max Havelaarlaan 1183, Amstelveen",
+      "description": "Spoedrit ambulance · Max Havelaarlaan 1183, Amstelveen — A1 13178 Max Havelaarlaan 1183 Amstelveen 128638",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-max-havelaarlaan-amstelveen-hpiubl",
+      "date": "2026-12-31T12:31:42+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Lindenlaan 1185, Amstelveen",
+      "description": "Spoedrit ambulance · Lindenlaan 1185, Amstelveen — A1 13179 Lindenlaan 1185 Amstelveen 128630",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-lindenlaan-amstelveen-g8kq6h",
+      "date": "2026-12-31T12:21:07+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Gerberastraat 1431, Aalsmeer",
+      "description": "Spoedrit ambulance · Gerberastraat 1431, Aalsmeer — A1 13177 Gerberastraat 1431 Aalsmeer 128621",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-gerberastraat-aalsmeer-j3mtky",
+      "date": "2026-12-31T12:06:54+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Hogedijk, Zevenhoven",
+      "description": "Ambulance zo spoedig mogelijk · Hogedijk, Zevenhoven — A2 Hogedijk ZEVNHV : 16163",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-hogedijk-zevenhoven-oaoml3",
+      "date": "2026-12-31T11:53:14+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Sportlaan 1421, Uithoorn",
+      "description": "Ambulance zo spoedig mogelijk · Sportlaan 1421, Uithoorn — A2 13341 Sportlaan 1421 Uithoorn 128601",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-sportlaan-uithoorn-rtuais",
+      "date": "2026-12-31T11:09:44+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Ambulance met grootst mogelijke spoed · Karel Doormanlaan, Uithoorn",
+      "description": "Ambulance met grootst mogelijke spoed · Karel Doormanlaan, Uithoorn — A0 (AED) 13177 Karel Doormanlaan 1421 Uithoorn 128600",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-karel-doormanlaan-uithoorn-o6q1sy",
+      "date": "2026-12-31T11:03:11+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Brandweer met spoed · Karel Doormanlaan, Uithoorn",
+      "description": "Brandweer met spoed · Karel Doormanlaan, Uithoorn — P 1 BAD-02 Reanimatie Karel Doormanlaan Uithoorn 135331",
+      "link": "https://sirenes.app/incident/2026-12-31-brandweer-karel-doormanlaan-uithoorn-mss1c3",
+      "date": "2026-12-31T11:02:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
+      "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13180 Zwarteweg 1431 Aalsmeer 128568",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-dwruxo",
+      "date": "2026-12-31T09:41:54+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Geplande ambulancezorg · Kringloop 1186, Amstelveen",
+      "description": "Geplande ambulancezorg · Kringloop 1186, Amstelveen — B2 13204 Kringloop 1186 Amstelveen 128546",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-kringloop-amstelveen-zrsl79",
+      "date": "2026-12-31T08:45:26+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Geplande ambulancezorg · Fideliolaan 1183, Amstelveen",
+      "description": "Geplande ambulancezorg · Fideliolaan 1183, Amstelveen — B2 13205 Fideliolaan 1183 Amstelveen 128542",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-fideliolaan-amstelveen-wicby8",
+      "date": "2026-12-31T08:44:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · De Muzen 1431, Aalsmeer",
+      "description": "Ambulance zo spoedig mogelijk · De Muzen 1431, Aalsmeer — A2 13177 De Muzen 1431 Aalsmeer 128530",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-de-muzen-aalsmeer-vvs6p5",
+      "date": "2026-12-31T08:11:24+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Geplande ambulancezorg · Laan van de Helende Meesters 1186, Amstelveen",
+      "description": "Geplande ambulancezorg · Laan van de Helende Meesters 1186, Amstelveen — B2 13203 Laan van de Helende Meesters 1186 Amstelveen 128521",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-laan-van-de-helende-meesters-amstelveen-kvfxci",
+      "date": "2026-12-31T07:23:45+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Pc Hooftlaan, Uithoorn",
+      "description": "Spoedrit ambulance · Pc Hooftlaan, Uithoorn — A1 13179 P.C. Hooftlaan 1422 Uithoorn 128519",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-pc-hooftlaan-uithoorn-kjz36e",
+      "date": "2026-12-31T07:14:31+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Geplande ambulancezorg · Groenelaan 1186, Amstelveen",
+      "description": "Geplande ambulancezorg · Groenelaan 1186, Amstelveen — B2 13201 Groenelaan 1186 Amstelveen 128517",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-groenelaan-amstelveen-mrz285",
+      "date": "2026-12-31T07:08:25+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen",
+      "description": "Ambulance zo spoedig mogelijk · Schoterhoek, Nieuwveen — A2 Ambulancepost Nieuwveen Schoterhoek NWVEEN VWS 16166",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-schoterhoek-nieuwveen-jpx4li",
+      "date": "2026-12-31T07:03:42+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
+      "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13177 Zwarteweg 1431 Aalsmeer 128516",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-twt96j",
+      "date": "2026-12-31T06:56:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Spoedrit ambulance · Mijdrecht",
+      "description": "Spoedrit ambulance · Mijdrecht — A1 Mijdrecht 215443",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-mijdrecht-fdmxip",
+      "date": "2026-12-31T05:39:14+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Spoedrit ambulance · Knobbelzwaan 1422, Uithoorn",
+      "description": "Spoedrit ambulance · Knobbelzwaan 1422, Uithoorn — A1 13166 Knobbelzwaan 1422 Uithoorn 128497",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-knobbelzwaan-uithoorn-bapuae",
+      "date": "2026-12-31T05:09:27+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Spoedrit ambulance · Geerland 1433, Kudelstaart",
+      "description": "Spoedrit ambulance · Geerland 1433, Kudelstaart — A1 13175 Geerland 1433 Kudelstaart 128496",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-geerland-kudelstaart-l1ahq9",
+      "date": "2026-12-31T04:52:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Spoedrit ambulance · Biekeweide, Woubrugge",
+      "description": "Spoedrit ambulance · Biekeweide, Woubrugge — A1 Biekeweide WOUBRG : 16174",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-biekeweide-woubrugge-jduuo2",
+      "date": "2026-12-31T04:39:08+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vrijenhoek, Zevenhoven",
+      "description": "Ambulance zo spoedig mogelijk · Vrijenhoek, Zevenhoven — A2 Vrijenhoek ZEVNHV : 16164",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-vrijenhoek-zevenhoven-1d4q51",
+      "date": "2026-12-31T03:46:08+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Spoedrit ambulance · Amprestraat, Kudelstaart",
+      "description": "Spoedrit ambulance · Amprestraat, Kudelstaart — A1 13175 Amperestraat 1433 Kudelstaart 128463",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-amprestraat-kudelstaart-odyn97",
+      "date": "2026-12-31T00:22:00+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Spoedrit ambulance · Zuidzijderweg, Oud Ade",
+      "description": "Spoedrit ambulance · Zuidzijderweg, Oud Ade — A1 Zuidzijderweg OUDADE : 16187",
+      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zuidzijderweg-oud-ade-pskxtn",
+      "date": "2026-12-31T00:07:14+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vinkeveen",
+      "description": "Ambulance zo spoedig mogelijk · Vinkeveen — A2 Vinkeveen 215368",
+      "link": "https://sirenes.app/incident/2026-12-30-ambulance-vinkeveen-nrx2si",
+      "date": "2026-12-30T23:58:18+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    }
+  ],
+  "sirenes_errors": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
     "RTV Midden Holland: ParseError"
