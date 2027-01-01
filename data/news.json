@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:28:36.829694+00:00",
+  "updated": "2027-01-01T21:59:46.792322+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -50,19 +50,27 @@
       "region": "Amstelland"
     },
     {
-      "title": "Automobilist raakt van de weg en ramt lichtmast en verkeersbord",
-      "description": "Op de N207 net buiten Alphen aan den Rijn zijn een lichtmast en een verkeersbord uit de grond gereden door een automobilist. De bestuurder belandde vrijdag rond 4.30 uur in de middenberm en ramde de lantaarnpaal en de wegaanwijzer.",
-      "link": "https://www.omroepwest.nl/112/5193269/automobilist-raakt-van-de-weg-en-ramt-lichtmast-en-verkeersbord",
-      "date": "2027-01-01T07:59:15+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
       "title": "Nieuw wandelboekje neemt wandelaars mee door buitengebied",
       "description": "Een nieuw wandelboekje brengt dertien routes door het boerenland in de regio samen. Ook Kaag en Braassem is met een wandelroute in het boekje vertegenwoordigd. Wethouder Relus Breeuwsma overhandigde het boekje aan wethouder Nick van Egmond van Kaag en Braassem.",
       "link": "https://www.studioalphen.nl/nieuws/nieuw-wandelboekje-neemt-wandelaars-mee-door-buitengebied/",
       "date": "2027-01-01T07:13:00+00:00",
       "source": "Studio Alphen",
+      "region": "Groene Hart"
+    },
+    {
+      "title": "Woningen ontruimd na vuurwerkvondst, ook 650 kilo gevonden bij verkeerscontrole",
+      "description": "In Katwijk zijn meerdere woningen ontruimd na het aantreffen van een berg vuurwerk en een zelfgemaakte bom. Ook bij een verkeerscontrole in Bodegraven was het raak. Er werden tweehonderd voertuigen gecontroleerd, meldt de politie donderdag. In totaal werd 650 kilo vuurwerk onderschept.",
+      "link": "https://www.omroepwest.nl/112/5193030/woningen-ontruimd-na-vuurwerkvondst-ook-650-kilo-gevonden-bij-verkeerscontrole",
+      "date": "2026-12-31T14:41:29+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
+      "title": "Zwaar en geïmproviseerd vuurwerk gevonden, ook wapens en duizenden euro's geld aangetroffen",
+      "description": "In Nieuwerbrug aan den Rijn en Waddinxveen is deze week zwaar en geïmproviseerd vuurwerk in beslag genomen. Het vuurwerk werd gevonden in twee voertuigen en in een schuur. Ook zijn een nepvuurwapen, een steekwapen, duizenden euro's aan contant geld en verdovende middelen gevonden.",
+      "link": "https://www.omroepwest.nl/misdaad/5192937/zwaar-en-geimproviseerd-vuurwerk-gevonden-ook-wapens-en-duizenden-euros-geld-aangetroffen",
+      "date": "2026-12-31T10:41:14+00:00",
+      "source": "Omroep West",
       "region": "Groene Hart"
     },
     {
@@ -356,6 +364,14 @@
       "region": "Groene Hart"
     },
     {
+      "title": "Woningen ontruimd na vuurwerkvondst, ook 650 kilo gevonden bij verkeerscontrole",
+      "description": "In Katwijk zijn meerdere woningen ontruimd na het aantreffen van een berg vuurwerk en een zelfgemaakte bom. Ook bij een verkeerscontrole in Bodegraven was het raak. Er werden tweehonderd voertuigen gecontroleerd, meldt de politie donderdag. In totaal werd 650 kilo vuurwerk onderschept.",
+      "link": "https://www.omroepwest.nl/112/5193030/woningen-ontruimd-na-vuurwerkvondst-ook-650-kilo-gevonden-bij-verkeerscontrole",
+      "date": "2026-12-31T14:41:29+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
       "title": "Radio op oudjaarsdag: Studio Alphen blikt terug op bewogen 2026",
       "description": "Van politieke verschuivingen en ingrijpende gebeurtenissen tot bijzondere prestaties en feestelijke hoogtepunten. 2026 had allemaal. Op oudejaarsdag blikken Studio Alphen en Studio Kaag en Braassem tussen 10 en 18 uur op de radio terug op het regionale nieuws van het afgelopen jaar.",
       "link": "https://www.studioalphen.nl/nieuws/radio-op-oudjaarsdag-studio-alphen-blikt-terug-op-bewogen-2026/",
@@ -429,6 +445,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Meteoorlaan, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Meteoorlaan, Alphen aan den Rijn — A2 AZLDP (14) HAP De LIMES (Alphen) Meteoorlaan ALPHRN : 16160",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-meteoorlaan-alphen-aan-den-rijn-swb5bl",
+      "date": "2027-01-01T21:34:01+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Aalsmeerderweg, Aalsmeer",
       "description": "Ambulance zo spoedig mogelijk · Aalsmeerderweg, Aalsmeer — A2 13180 Aalsmeerderweg Aalsmeer 373",
@@ -1324,14 +1348,6 @@
       "date": "2027-01-01T01:23:39+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16155",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-tf1k78",
-      "date": "2027-01-01T01:18:46+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
     },
     {
       "title": "Brandweer-uitruk · Clusiusstraat, Aalsmeer",
