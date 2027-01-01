@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:32:50.062869+00:00",
+  "updated": "2027-01-01T13:38:46.470641+00:00",
   "items": [
     {
       "title": "Jaarwisseling in Uithoorn en De Kwakel goed verlopen ondanks veel vuurwerk | Rick FM",
@@ -245,6 +245,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Sportlaan, Zevenhoven",
+      "description": "Ambulance zo spoedig mogelijk · Sportlaan, Zevenhoven — A2 Sportlaan ZEVNHV Directe inzet 16165",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-sportlaan-zevenhoven-rwvp9e",
+      "date": "2027-01-01T13:37:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Westkanaalweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Westkanaalweg, Alphen aan den Rijn — A2 Westkanaalweg ALPHRN Directe inzet 16166",
+      "link": "https://sirenes.app/incident/2027-01-01-ambulance-westkanaalweg-alphen-aan-den-rijn-mc78cp",
+      "date": "2027-01-01T13:34:33+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Sint Jorisstraat, Alphen aan den Rijn",
       "description": "Ambulance zo spoedig mogelijk · Sint Jorisstraat, Alphen aan den Rijn — A2 Sint Jorisstraat ALPHRN : 16164",
@@ -1070,14 +1086,6 @@
       "city": "Uithoorn"
     },
     {
-      "title": "Brandweer-uitruk · President Kennedylaan, Alphen aan den Rijn",
-      "description": "Brandweer-uitruk · President Kennedylaan, Alphen aan den Rijn — P 2 BDH-18 BR container President Kennedylaan Alphen aan den Rijn 162233",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-president-kennedylaan-alphen-aan-den-rijn-3rfjhc",
-      "date": "2026-12-31T22:09:30+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn",
       "description": "Spoedrit ambulance · Ondernemingsweg 1422, Uithoorn — A1 13178 Ondernemingsweg 1422 Uithoorn 128844",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-ondernemingsweg-uithoorn-41f56b",
@@ -1436,14 +1444,6 @@
       "date": "2026-12-31T04:52:37+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
-    },
-    {
-      "title": "Spoedrit ambulance · Biekeweide, Woubrugge",
-      "description": "Spoedrit ambulance · Biekeweide, Woubrugge — A1 Biekeweide WOUBRG : 16174",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-biekeweide-woubrugge-jduuo2",
-      "date": "2026-12-31T04:39:08+00:00",
-      "source": "Sirenes.app",
-      "city": "Kaag en Braassem"
     }
   ],
   "sirenes_errors": [],
