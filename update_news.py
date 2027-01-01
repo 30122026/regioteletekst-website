@@ -126,6 +126,51 @@ def fetch_police_api(location):
         })
     return results
 
+SIRENES_GEMEENTEN = [
+    {"name": "Aalsmeer", "slug": "aalsmeer"},
+    {"name": "Amstelveen", "slug": "amstelveen"},
+    {"name": "Uithoorn", "slug": "uithoorn"},
+    {"name": "De Ronde Venen", "slug": "de-ronde-venen"},
+    {"name": "Nieuwkoop", "slug": "nieuwkoop"},
+    {"name": "Kaag en Braassem", "slug": "kaag-en-braassem"},
+    {"name": "Alphen aan den Rijn", "slug": "alphen-aan-den-rijn"},
+]
+
+def fetch_sirenes(gemeente):
+    url = "https://sirenes.app/rss/" + gemeente["slug"]
+    request = Request(url, headers={
+        "User-Agent": "RegioTeletekst/1.0 (redactionele RSS-lezer)",
+        "Accept": "application/rss+xml, application/xml, text/xml",
+    })
+    with urlopen(request, timeout=25) as response:
+        root = ET.fromstring(response.read(2_000_000))
+    results = []
+    for node in root.iter():
+        if node.tag.split("}")[-1].lower() not in ("item", "entry"):
+            continue
+        title = clean(text_in(node, ["title"]))
+        link = text_in(node, ["link"])
+        if not link:
+            for child in node:
+                if child.tag.split("}")[-1].lower() == "link":
+                    link = child.attrib.get("href", "")
+                    break
+        description = clean(text_in(node, ["description", "summary", "content"]))
+        date = parse_date(text_in(node, ["pubdate", "published", "updated", "date"]))
+        if not title:
+            continue
+        if not link.startswith(("http://", "https://")):
+            link = "https://sirenes.app/"
+        results.append({
+            "title": title,
+            "description": description[:400],
+            "link": link,
+            "date": date,
+            "source": "Sirenes.app",
+            "city": gemeente["name"],
+        })
+    return results
+
 def main():
     items, errors = [], []
     for feed in FEEDS:
@@ -133,6 +178,12 @@ def main():
             items.extend(fetch(feed))
         except Exception as exc:
             errors.append(f'{feed["name"]}: {type(exc).__name__}')
+    sirenes_items, sirenes_errors = [], []
+    for gemeente in SIRENES_GEMEENTEN:
+        try:
+            sirenes_items.extend(fetch_sirenes(gemeente))
+        except Exception as exc:
+            sirenes_errors.append(gemeente["name"] + ": " + type(exc).__name__ + ": " + str(exc)[:120])
     police_items, police_errors = [], []
     for location in POLICE_API_LOCATIONS:
         try:
@@ -166,6 +217,8 @@ def main():
         "updated": datetime.now(timezone.utc).isoformat(),
         "items": unique[:150],
         "police_items": police_unique[:100],
+        "sirenes_items": sorted(sirenes_items, key=timestamp, reverse=True)[:150],
+        "sirenes_errors": sirenes_errors,
         "errors": errors,
         "police_errors": police_errors,
     }
