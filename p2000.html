@@ -70,26 +70,27 @@ function addMessage(x,prepend=true){
 }
 async function load(){
  const b=document.getElementById("refresh");b.disabled=true;
- document.getElementById("state").textContent="Actuele meldingen ophalen…";
+ document.getElementById("state").textContent="Meldingen uit de veiligheidsregio’s ophalen…";
  try{
-  const requests=knownCities.map(city=>({city,params:{"filter[city]":city,per_page:"100"}}));
-  requests.push({city:"Kaag en Braassem",params:{"filter[search]":"Kaag en Braassem",per_page:"100"}});
-  const batches=await Promise.all(requests.map(async item=>{
-   const u="https://p2000.network/api/p2000-messages?"+new URLSearchParams(item.params);
-   const r=await fetch(u,{cache:"no-store"});
-   if(!r.ok)throw Error("API-fout ("+r.status+")");
-   const j=await r.json();
-   return Array.isArray(j.data)?j.data:[];
+  const regions=["Amsterdam-Amstelland","Hollands Midden","Utrecht"];
+  const batches=await Promise.all(regions.map(async region=>{
+   const params=new URLSearchParams({"filter[region]":region,per_page:"200"});
+   const response=await fetch("https://p2000.network/api/p2000-messages?"+params,{cache:"no-store"});
+   if(!response.ok)throw Error("Bron tijdelijk niet bereikbaar ("+response.status+")");
+   const json=await response.json();
+   return Array.isArray(json.data)?json.data:[];
   }));
-  const all=batches.flat().sort((a,b)=>new Date(pick(a,["message_date","created_at","timestamp","time","date","sent_at"]))-new Date(pick(b,["message_date","created_at","timestamp","time","date","sent_at"])));
-  all.forEach(x=>addMessage(x,false));
-  document.getElementById("state").textContent=shown+" meldingen gevonden";
-  document.getElementById("updated").textContent="Laatst gecontroleerd: "+new Date().toLocaleString("nl-NL")+" · liveverbinding wordt gestart";
-  if(shown===0)document.getElementById("items").innerHTML="<p>Op dit moment zijn er geen recente meldingen gevonden voor de geselecteerde plaatsen. De pagina blijft luisteren naar nieuwe meldingen.</p>";
+  const all=batches.flat();
+  const unique=[...new Map(all.map(x=>[String(pick(x,["id","message_id","uuid"])||JSON.stringify(x)),x])).values()];
+  unique.sort((x,y)=>new Date(pick(x,["message_date","created_at","timestamp","time","date","sent_at"]))-new Date(pick(y,["message_date","created_at","timestamp","time","date","sent_at"])));
+  unique.forEach(x=>addMessage(x,false));
+  document.getElementById("state").textContent=shown+" meldingen in de geselecteerde plaatsen";
+  document.getElementById("updated").textContent="Laatst gecontroleerd: "+new Date().toLocaleString("nl-NL");
+  if(shown===0)document.getElementById("items").innerHTML="<p>Geen meldingen gevonden voor Uithoorn, Nieuwkoop, Zevenhoven, Nieuwveen, Ter Aar, Kaag en Braassem en Noorden. De regionale feeds zijn wel opgehaald; mogelijk bevat de melding geen plaatsnaam die we kunnen herkennen.</p>";
  }catch(e){
   document.getElementById("state").textContent="Meldingen tijdelijk niet beschikbaar";
-  document.getElementById("updated").textContent="API-fout: "+e.message;
-  document.getElementById("items").innerHTML='<p class="notice">De P2000-bron kon niet worden bereikt. De pagina probeert het automatisch opnieuw.</p>';
+  document.getElementById("updated").textContent=e.message;
+  document.getElementById("items").innerHTML='<p class="notice">De P2000-bron kon niet worden bereikt. Probeer het later opnieuw.</p>';
  }finally{b.disabled=false;}
 }
 function startLive(){
