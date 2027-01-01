@@ -27,7 +27,7 @@ class StudioNieuwkoopParser(HTMLParser):
         attrs = dict(attrs)
         if tag.lower() == "a":
             href = attrs.get("href", "")
-            if re.match(r"^https?://studionieuwkoop\\.nl/nieuws/[^?#]+/?$", href) or re.match(r"^/nieuws/[^?#]+/?$", href):
+            if re.match(r"^https?://studionieuwkoop\.nl/nieuws/[^?#]+/?$", href) or re.match(r"^/nieuws/[^?#]+/?$", href):
                 if self.current is None:
                     self.current = {"href": href if href.startswith("http") else "https://studionieuwkoop.nl" + href, "title": ""}
                     self.depth = 1
