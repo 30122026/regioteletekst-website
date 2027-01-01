@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:40:04.097983+00:00",
+  "updated": "2027-01-01T09:29:52.627437+00:00",
   "items": [
     {
       "title": "Nieuw wandelboekje neemt wandelaars mee door buitengebied",
@@ -53,7 +53,7 @@
   "police_items": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: ParseError"
+    "RTV Midden Holland: URLError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError",
