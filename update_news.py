@@ -85,6 +85,47 @@ def fetch(feed):
         })
     return results
 
+POLICE_API_LOCATIONS = [
+    {"name": "Aalsmeer / Uithoorn", "lat": "52.250", "lon": "4.795"},
+    {"name": "Nieuwkoop", "lat": "52.150", "lon": "4.776"},
+    {"name": "Alphen aan den Rijn", "lat": "52.129", "lon": "4.655"},
+    {"name": "Kaag en Braassem", "lat": "52.190", "lon": "4.590"},
+    {"name": "Bodegraven / Gouda", "lat": "52.015", "lon": "4.720"},
+    {"name": "Woerden", "lat": "52.085", "lon": "4.883"},
+]
+
+def fetch_police_api(location):
+    params = (
+        "language=nl"
+        f"&lat={location['lat']}&lon={location['lon']}"
+        "&radius=25.0&maxnumberofitems=25&offset=0"
+    )
+    url = "https://api.politie.nl/v4/nieuws/lokaal?" + params
+    request = Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; RegioTeletekst/1.0)",
+        "Accept": "application/json",
+    })
+    with urlopen(request, timeout=25) as response:
+        payload = json.loads(response.read(3_000_000).decode("utf-8"))
+    results = []
+    for item in payload.get("nieuwsberichten", []):
+        title = clean(item.get("titel") or item.get("displayName") or item.get("name") or "")
+        description = clean(item.get("introductie") or "")
+        link = item.get("url") or ""
+        if link.startswith("/"):
+            link = "https://www.politie.nl" + link
+        if not title or not link.startswith(("http://", "https://")):
+            continue
+        results.append({
+            "title": title,
+            "description": description[:500],
+            "link": link,
+            "date": parse_date(item.get("publicatieDatum", "")),
+            "source": "Politie.nl",
+            "region": "Politie 112",
+        })
+    return results
+
 def main():
     items, errors = [], []
     for feed in FEEDS:
@@ -93,11 +134,11 @@ def main():
         except Exception as exc:
             errors.append(f'{feed["name"]}: {type(exc).__name__}')
     police_items, police_errors = [], []
-    for feed in POLICE_FEEDS:
+    for location in POLICE_API_LOCATIONS:
         try:
-            police_items.extend(fetch(feed))
+            police_items.extend(fetch_police_api(location))
         except Exception as exc:
-            police_errors.append(f'{feed["name"]}: {type(exc).__name__}')
+            police_errors.append(f'{location["name"]}: {type(exc).__name__}')
     def timestamp(item):
         try:
             return datetime.fromisoformat(item["date"].replace("Z", "+00:00")).timestamp()
