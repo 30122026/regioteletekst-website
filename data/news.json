@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T12:09:54.649346+00:00",
+  "updated": "2027-01-02T12:51:33.268007+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -14,6 +14,14 @@
       "description": "Tijdens oud en nieuw zijn hulpdiensten negen keer in actie gekomen in de gemeente Nieuwkoop. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192871/negen-incidenten-tijdens-oud-en-nieuw-in-nieuwkoop-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:42:05+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
+      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:28:01+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
@@ -332,6 +340,14 @@
       "region": "Groene Hart"
     },
     {
+      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:28:01+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
       "title": "20 incidenten tijdens oud en nieuw in Gouda, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten twintig keer in actie gekomen in de gemeente Gouda. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192857/20-incidenten-tijdens-oud-en-nieuw-in-gouda-zo-is-jaarwisseling-verlopen",
@@ -429,6 +445,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Brandweer met spoed · Ophelialaan, Aalsmeer",
+      "description": "Brandweer met spoed · Ophelialaan, Aalsmeer — P 1 BAD-02 BR woning (schoorsteen) Ophelialaan Aalsmeer 124250 135231 135232",
+      "link": "https://sirenes.app/incident/2027-01-02-brandweer-ophelialaan-aalsmeer-6q6qma",
+      "date": "2027-01-02T12:29:52+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
+    {
+      "title": "Spoedrit ambulance · Raadhuisplein, Hazerswoude-Dorp",
+      "description": "Spoedrit ambulance · Raadhuisplein, Hazerswoude-Dorp — A1 Ons Huis Raadhuisplein HAZDRP : 16372",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-raadhuisplein-hazerswoude-dorp-4la0qr",
+      "date": "2027-01-02T12:28:00+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Geplande ambulancezorg · Madame Curiestraat 1433, Kudelstaart",
       "description": "Geplande ambulancezorg · Madame Curiestraat 1433, Kudelstaart — B2 13208 Madame Curiestraat 1433 Kudelstaart 553",
@@ -1502,14 +1534,6 @@
       "city": "Nieuwkoop"
     },
     {
-      "title": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Julianastraat, Alphen aan den Rijn — A2 Alle Hens Julianastraat ALPHRN Directe inzet 16160",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-julianastraat-alphen-aan-den-rijn-z3nokm",
-      "date": "2027-01-01T03:07:54+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Ambulance zo spoedig mogelijk · Marketentster 1188, Amstelveen",
       "description": "Ambulance zo spoedig mogelijk · Marketentster 1188, Amstelveen — A2 13177 Marketentster 1188 Amstelveen 94",
       "link": "https://sirenes.app/incident/2027-01-01-ambulance-marketentster-amstelveen-375wej",
@@ -1620,14 +1644,6 @@
       "date": "2026-12-31T23:53:24+00:00",
       "source": "Sirenes.app",
       "city": "Kaag en Braassem"
-    },
-    {
-      "title": "Brandweer met spoed · Fokkemast, Uithoorn",
-      "description": "Brandweer met spoed · Fokkemast, Uithoorn — P 1 BAD-03 BR buiten (buiten) Fokkemast Uithoorn 135331",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-fokkemast-uithoorn-2cd3l6",
-      "date": "2026-12-31T23:41:02+00:00",
-      "source": "Sirenes.app",
-      "city": "Uithoorn"
     }
   ],
   "sirenes_errors": [],
