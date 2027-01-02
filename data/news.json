@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:45:24.448487+00:00",
+  "updated": "2027-01-02T10:53:05.604554+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -445,6 +445,30 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vinkeveen",
+      "description": "Ambulance zo spoedig mogelijk · Vinkeveen — A2 Vinkeveen 821",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-vinkeveen-y1wg61",
+      "date": "2027-01-02T10:51:27+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Waterhoen, Noorden",
+      "description": "Ambulance zo spoedig mogelijk · Waterhoen, Noorden — A2 Waterhoen NDEN Directe inzet 16165",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-waterhoen-noorden-y0n1gu",
+      "date": "2027-01-02T10:49:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Woudsedijk, Ter Aar",
+      "description": "Ambulance zo spoedig mogelijk · Woudsedijk, Ter Aar — A2 Woudsedijk TRAAR : 16180",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-woudsedijk-ter-aar-vsq7x2",
+      "date": "2027-01-02T10:48:18+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
     {
       "title": "Spoedrit ambulance · Hogeveenseweg, Benthuizen",
       "description": "Spoedrit ambulance · Hogeveenseweg, Benthuizen — A1 N209 - Hogeveenseweg BENTHZ : 15133",
@@ -1620,30 +1644,6 @@
       "date": "2026-12-31T21:29:35+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
-    },
-    {
-      "title": "Brandweer met spoed · Karolus, Mijdrecht",
-      "description": "Brandweer met spoed · Karolus, Mijdrecht — P 1 BMD-04 BR wegvervoer (Auto) Karolus Mijdrecht 091331",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-karolus-mijdrecht-xgs5we",
-      "date": "2026-12-31T21:11:13+00:00",
-      "source": "Sirenes.app",
-      "city": "De Ronde Venen"
-    },
-    {
-      "title": "Spoedrit ambulance · Lindenlaan 1185, Amstelveen",
-      "description": "Spoedrit ambulance · Lindenlaan 1185, Amstelveen — A1 13175 Lindenlaan 1185 Amstelveen 128812",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-lindenlaan-amstelveen-j3knp9",
-      "date": "2026-12-31T20:10:57+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Spoedrit ambulance · Lindenhof 1185, Amstelveen",
-      "description": "Spoedrit ambulance · Lindenhof 1185, Amstelveen — A1 13176 Lindenhof 1185 Amstelveen 128806",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-lindenhof-amstelveen-ji41tx",
-      "date": "2026-12-31T19:44:29+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
     }
   ],
   "sirenes_errors": [],
