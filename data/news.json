@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-02T09:44:15.920838+00:00",
+  "updated": "2027-01-02T10:15:04.960927+00:00",
   "items": [
+    {
+      "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten achttien keer in actie gekomen in de gemeente Waddinxveen. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5193410/18-incidenten-tijdens-oud-en-nieuw-in-waddinxveen-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:56:13+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
     {
       "title": "Negen incidenten tijdens oud en nieuw in Nieuwkoop, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten negen keer in actie gekomen in de gemeente Nieuwkoop. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
@@ -10,18 +18,18 @@
       "region": "Groene Hart"
     },
     {
-      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:28:01+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
       "title": "20 incidenten tijdens oud en nieuw in Gouda, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten twintig keer in actie gekomen in de gemeente Gouda. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192857/20-incidenten-tijdens-oud-en-nieuw-in-gouda-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:20:19+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
+      "title": "23 incidenten tijdens oud en nieuw in Bodegraven-Reeuwijk, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten 23 keer in actie gekomen in de gemeente Bodegraven-Reeuwijk. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5192853/23-incidenten-tijdens-oud-en-nieuw-in-bodegraven-reeuwijk-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:18:24+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
@@ -308,6 +316,14 @@
   ],
   "police_items": [
     {
+      "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten achttien keer in actie gekomen in de gemeente Waddinxveen. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5193410/18-incidenten-tijdens-oud-en-nieuw-in-waddinxveen-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:56:13+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
       "title": "Negen incidenten tijdens oud en nieuw in Nieuwkoop, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten negen keer in actie gekomen in de gemeente Nieuwkoop. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192871/negen-incidenten-tijdens-oud-en-nieuw-in-nieuwkoop-zo-is-jaarwisseling-verlopen",
@@ -316,18 +332,18 @@
       "region": "Groene Hart"
     },
     {
-      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:28:01+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
       "title": "20 incidenten tijdens oud en nieuw in Gouda, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten twintig keer in actie gekomen in de gemeente Gouda. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192857/20-incidenten-tijdens-oud-en-nieuw-in-gouda-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:20:19+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
+      "title": "23 incidenten tijdens oud en nieuw in Bodegraven-Reeuwijk, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten 23 keer in actie gekomen in de gemeente Bodegraven-Reeuwijk. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5192853/23-incidenten-tijdens-oud-en-nieuw-in-bodegraven-reeuwijk-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:18:24+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
@@ -413,6 +429,46 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Brandweer-uitruk · Bospad, Oud Ade",
+      "description": "Brandweer-uitruk · Bospad, Oud Ade — P 2 BDH-04 Nacontrole Bospad Oud Ade 164130",
+      "link": "https://sirenes.app/incident/2027-01-02-brandweer-bospad-oud-ade-b436ld",
+      "date": "2027-01-02T10:05:14+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Irislaan 1424, De Kwakel",
+      "description": "Ambulance zo spoedig mogelijk · Irislaan 1424, De Kwakel — A2 13175 Irislaan 1424 De Kwakel 523",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-irislaan-de-kwakel-bnnkdn",
+      "date": "2027-01-02T09:54:56+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Brandweer met spoed · Irislaan, De Kwakel",
+      "description": "Brandweer met spoed · Irislaan, De Kwakel — P 1 BAD-05 Ass. Ambu (deur openen) Irislaan De Kwakel 135331",
+      "link": "https://sirenes.app/incident/2027-01-02-brandweer-irislaan-de-kwakel-d1lkui",
+      "date": "2027-01-02T09:54:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Geplande ambulancezorg · Irislaan 1424, De Kwakel",
+      "description": "Geplande ambulancezorg · Irislaan 1424, De Kwakel — B2 13204 Irislaan 1424 De Kwakel 519",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-irislaan-de-kwakel-8bm121",
+      "date": "2027-01-02T09:51:35+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Spoedrit ambulance · Ruygenborch, Zevenhoven",
+      "description": "Spoedrit ambulance · Ruygenborch, Zevenhoven — A1 Ruygenborch ZEVNHV : 16165",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-ruygenborch-zevenhoven-7ax279",
+      "date": "2027-01-02T09:45:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Nieuwkoop"
+    },
     {
       "title": "Spoedrit ambulance · Dokter Stapensastraat, Leimuiden",
       "description": "Spoedrit ambulance · Dokter Stapensastraat, Leimuiden — A1 Herbergier Dokter Stapenseastraat LEIMDN : 16183",
@@ -1572,52 +1628,12 @@
       "date": "2026-12-31T18:36:37+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
-    },
-    {
-      "title": "Geplande ambulancezorg · Wimbledonpark 1185, Amstelveen",
-      "description": "Geplande ambulancezorg · Wimbledonpark 1185, Amstelveen — B2 13217 Wimbledonpark 1185 Amstelveen 128785",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-wimbledonpark-amstelveen-f7h3p6",
-      "date": "2026-12-31T18:25:39+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Spoedrit ambulance · Hornweg 1432, Aalsmeer",
-      "description": "Spoedrit ambulance · Hornweg 1432, Aalsmeer — A1 13103 Hornweg 1432 Aalsmeer 128780",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-hornweg-aalsmeer-bc4n37",
-      "date": "2026-12-31T18:16:54+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Hazelaarstraat, Ter Aar",
-      "description": "Ambulance zo spoedig mogelijk · Hazelaarstraat, Ter Aar — A2 Hazelaarstraat TRAAR Directe inzet 16162",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-hazelaarstraat-ter-aar-484q2m",
-      "date": "2026-12-31T17:38:05+00:00",
-      "source": "Sirenes.app",
-      "city": "Nieuwkoop"
-    },
-    {
-      "title": "Politie · A4, Rijpwetering",
-      "description": "Politie · A4, Rijpwetering — Prio 4 A4 Li 25,6 RIJPWT Wegverkeer verkeersstremming (soort stremming: pechgeval)",
-      "link": "https://sirenes.app/incident/2026-12-31-politie-a4-rijpwetering-pf4y36",
-      "date": "2026-12-31T16:46:03+00:00",
-      "source": "Sirenes.app",
-      "city": "Kaag en Braassem"
-    },
-    {
-      "title": "Spoedrit ambulance · Anne Frankstraat 1183, Amstelveen",
-      "description": "Spoedrit ambulance · Anne Frankstraat 1183, Amstelveen — A1 13105 Anne Frankstraat 1183 Amstelveen 128739",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-anne-frankstraat-amstelveen-g68y6f",
-      "date": "2026-12-31T16:30:41+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
     }
   ],
   "sirenes_errors": [],
   "errors": [
     "Groene Hart Koerier: HTTPError",
-    "RTV Midden Holland: URLError"
+    "RTV Midden Holland: ParseError"
   ],
   "police_errors": [
     "Aalsmeer: HTTPError: HTTP Error 403: Forbidden",
