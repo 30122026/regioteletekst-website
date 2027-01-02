@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:26:09.266152+00:00",
+  "updated": "2027-01-02T00:54:54.817328+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -429,6 +429,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Hugo de Vriesstraat 1431, Aalsmeer",
+      "description": "Spoedrit ambulance · Hugo de Vriesstraat 1431, Aalsmeer — A1 13176 Hugo de Vriesstraat 1431 Aalsmeer 416",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-hugo-de-vriesstraat-aalsmeer-9aivpm",
+      "date": "2027-01-02T00:53:42+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
     {
       "title": "Geplande ambulancezorg · Etna 1186, Amstelveen",
       "description": "Geplande ambulancezorg · Etna 1186, Amstelveen — B2 13220 Etna 1186 Amstelveen 409",
@@ -1618,14 +1626,6 @@
       "description": "Ambulance zo spoedig mogelijk · Stadstuinen 1181, Amstelveen — A2 13179 Stadstuinen 1181 Amstelveen 128697",
       "link": "https://sirenes.app/incident/2026-12-31-ambulance-stadstuinen-amstelveen-sa2bd9",
       "date": "2026-12-31T14:01:31+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen",
-      "description": "Spoedrit ambulance · Laan van de Helende Meesters 1186, Amstelveen — A1 (DIA) 13174 Laan van de Helende Meesters 1186 Amstelveen 128660",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-laan-van-de-helende-meesters-amstelveen-27j9n9",
-      "date": "2026-12-31T13:07:14+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
     }
