@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:16:57.241328+00:00",
+  "updated": "2027-01-02T03:08:14.982522+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -429,6 +429,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Biesbosch 1181, Amstelveen",
+      "description": "Spoedrit ambulance · Biesbosch 1181, Amstelveen — A1 13112 Biesbosch 1181 Amstelveen 437",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-biesbosch-amstelveen-58z622",
+      "date": "2027-01-02T02:43:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Ambulance zo spoedig mogelijk · Van Brederodestraat, Zwammerdam",
       "description": "Ambulance zo spoedig mogelijk · Van Brederodestraat, Zwammerdam — A2 Van Brederodestraat ZWAMMD Directe inzet 16164",
@@ -1620,14 +1628,6 @@
       "date": "2026-12-31T14:04:10+00:00",
       "source": "Sirenes.app",
       "city": "Kaag en Braassem"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Stadstuinen 1181, Amstelveen",
-      "description": "Ambulance zo spoedig mogelijk · Stadstuinen 1181, Amstelveen — A2 13179 Stadstuinen 1181 Amstelveen 128697",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-stadstuinen-amstelveen-sa2bd9",
-      "date": "2026-12-31T14:01:31+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
     }
   ],
   "sirenes_errors": [],
