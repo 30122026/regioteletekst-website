@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:08:14.982522+00:00",
+  "updated": "2027-01-02T03:51:32.584564+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -429,6 +429,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Schweitzerstraat 1433, Kudelstaart",
+      "description": "Spoedrit ambulance · Schweitzerstraat 1433, Kudelstaart — A1 13176 Schweitzerstraat 1433 Kudelstaart 441",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-schweitzerstraat-kudelstaart-y3f0li",
+      "date": "2027-01-02T03:26:14+00:00",
+      "source": "Sirenes.app",
+      "city": "Aalsmeer"
+    },
     {
       "title": "Spoedrit ambulance · Biesbosch 1181, Amstelveen",
       "description": "Spoedrit ambulance · Biesbosch 1181, Amstelveen — A1 13112 Biesbosch 1181 Amstelveen 437",
@@ -1620,14 +1628,6 @@
       "date": "2026-12-31T14:08:16+00:00",
       "source": "Sirenes.app",
       "city": "Nieuwkoop"
-    },
-    {
-      "title": "Spoedrit ambulance · Peppelhof, Leimuiden",
-      "description": "Spoedrit ambulance · Peppelhof, Leimuiden — A1 Peppelhof LEIMDN : 16173",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-peppelhof-leimuiden-na6bds",
-      "date": "2026-12-31T14:04:10+00:00",
-      "source": "Sirenes.app",
-      "city": "Kaag en Braassem"
     }
   ],
   "sirenes_errors": [],
