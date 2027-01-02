@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:15:04.960927+00:00",
+  "updated": "2027-01-02T10:45:24.448487+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -14,6 +14,14 @@
       "description": "Tijdens oud en nieuw zijn hulpdiensten negen keer in actie gekomen in de gemeente Nieuwkoop. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192871/negen-incidenten-tijdens-oud-en-nieuw-in-nieuwkoop-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:42:05+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
+      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:28:01+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
@@ -332,6 +340,14 @@
       "region": "Groene Hart"
     },
     {
+      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
+      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
+      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
+      "date": "2027-01-01T14:28:01+00:00",
+      "source": "Omroep West",
+      "region": "Groene Hart"
+    },
+    {
       "title": "20 incidenten tijdens oud en nieuw in Gouda, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten twintig keer in actie gekomen in de gemeente Gouda. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192857/20-incidenten-tijdens-oud-en-nieuw-in-gouda-zo-is-jaarwisseling-verlopen",
@@ -429,6 +445,62 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Hogeveenseweg, Benthuizen",
+      "description": "Spoedrit ambulance · Hogeveenseweg, Benthuizen — A1 N209 - Hogeveenseweg BENTHZ : 15133",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-hogeveenseweg-benthuizen-wcsksz",
+      "date": "2027-01-02T10:42:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Hogeveenseweg, Benthuizen",
+      "description": "Spoedrit ambulance · Hogeveenseweg, Benthuizen — A1 N209 - Hogeveenseweg BENTHZ : 15145",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-hogeveenseweg-benthuizen-wms6hy",
+      "date": "2027-01-02T10:41:31+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Politie · Hogeveenseweg, Benthuizen",
+      "description": "Politie · Hogeveenseweg, Benthuizen — Prio 1 N209 - Hogeveenseweg BENTHZ Ongeval wegvervoer letsel",
+      "link": "https://sirenes.app/incident/2027-01-02-politie-hogeveenseweg-benthuizen-y0q6yt",
+      "date": "2027-01-02T10:40:56+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Spoedrit ambulance · Gouwsluisseweg, Alphen aan den Rijn",
+      "description": "Spoedrit ambulance · Gouwsluisseweg, Alphen aan den Rijn — A1 Gouwsluisseweg ALPHRN : 16166",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-gouwsluisseweg-alphen-aan-den-rijn-1kccwr",
+      "date": "2027-01-02T10:40:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
+    {
+      "title": "Geplande ambulancezorg · Bertha Von Suttnerlaan 1187, Amstelveen",
+      "description": "Geplande ambulancezorg · Bertha Von Suttnerlaan 1187, Amstelveen — B2 13204 Bertha von Suttnerlaan 1187 Amstelveen 531",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-bertha-von-suttnerlaan-amstelveen-0e24k7",
+      "date": "2027-01-02T10:37:29+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Spoedrit ambulance · Startbaan 1187, Amstelveen",
+      "description": "Spoedrit ambulance · Startbaan 1187, Amstelveen — A1 13177 Startbaan 1187 Amstelveen 530",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-startbaan-amstelveen-1mx08v",
+      "date": "2027-01-02T10:30:20+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Gouwsluisseweg, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Gouwsluisseweg, Alphen aan den Rijn — A2 Gouwsluisseweg ALPHRN Directe inzet 16386",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-gouwsluisseweg-alphen-aan-den-rijn-763xip",
+      "date": "2027-01-02T10:25:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Brandweer-uitruk · Bospad, Oud Ade",
       "description": "Brandweer-uitruk · Bospad, Oud Ade — P 2 BDH-04 Nacontrole Bospad Oud Ade 164130",
@@ -1406,38 +1478,6 @@
       "city": "Uithoorn"
     },
     {
-      "title": "Ambulance zo spoedig mogelijk · Korenmolen, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Korenmolen, Alphen aan den Rijn — A2 Korenmolen ALPHRN Directe inzet 16170",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-korenmolen-alphen-aan-den-rijn-x4llk1",
-      "date": "2027-01-01T02:36:28+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Spoedrit ambulance · Havixhorst, Alphen aan den Rijn",
-      "description": "Spoedrit ambulance · Havixhorst, Alphen aan den Rijn — A1 Havixhorst ALPHRN : 16170",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-havixhorst-alphen-aan-den-rijn-adnxzq",
-      "date": "2027-01-01T02:21:03+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Brandweer-uitruk · Grijpensteinstraat, Alphen aan den Rijn",
-      "description": "Brandweer-uitruk · Grijpensteinstraat, Alphen aan den Rijn — P 2 BDH-19 BR afval De Ruijterstraat Grijpensteinstraat Alphen aan den Rijn 162233",
-      "link": "https://sirenes.app/incident/2027-01-01-brandweer-grijpensteinstraat-alphen-aan-den-rijn-9fyx79",
-      "date": "2027-01-01T02:15:33+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Vorkweg, Alphen aan den Rijn — A2 Ambulancepost Alphen a/d Rijn Vorkweg ALPHRN VWS 16170",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-vorkweg-alphen-aan-den-rijn-b3ek9g",
-      "date": "2027-01-01T02:07:35+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Ambulance zo spoedig mogelijk · Fuutstraat, Nieuwkoop",
       "description": "Ambulance zo spoedig mogelijk · Fuutstraat, Nieuwkoop — A2 Fuutstraat NWKOOP Directe inzet 16164",
       "link": "https://sirenes.app/incident/2027-01-01-ambulance-fuutstraat-nieuwkoop-4sechf",
@@ -1468,14 +1508,6 @@
       "date": "2027-01-01T01:54:01+00:00",
       "source": "Sirenes.app",
       "city": "Kaag en Braassem"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Klompenmaker, Alphen aan den Rijn",
-      "description": "Ambulance zo spoedig mogelijk · Klompenmaker, Alphen aan den Rijn — A2 Klompenmaker ALPHRN Directe inzet 16165",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-klompenmaker-alphen-aan-den-rijn-eye6oc",
-      "date": "2027-01-01T01:48:16+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
     },
     {
       "title": "Brandweer-uitruk · Meander, Amstelveen",
@@ -1612,22 +1644,6 @@
       "date": "2026-12-31T19:44:29+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
-    },
-    {
-      "title": "Geplande hoogcomplexe ambulancezorg · Wimbledonpark 1185, Amstelveen",
-      "description": "Geplande hoogcomplexe ambulancezorg · Wimbledonpark 1185, Amstelveen — B1 13174 Wimbledonpark 1185 Amstelveen 128789",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-wimbledonpark-amstelveen-9z0wk5",
-      "date": "2026-12-31T18:44:07+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Brandweer met spoed · Hornweg, Aalsmeer",
-      "description": "Brandweer met spoed · Hornweg, Aalsmeer — P 1 Ass. Ambu (afhijsen) Hornweg Aalsmeer 135151 135231",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-hornweg-aalsmeer-babfcn",
-      "date": "2026-12-31T18:36:37+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
     }
   ],
   "sirenes_errors": [],
