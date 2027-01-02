@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:38:37.684418+00:00",
+  "updated": "2027-01-02T01:52:00.333459+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -429,6 +429,14 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Van Brederodestraat, Zwammerdam",
+      "description": "Ambulance zo spoedig mogelijk · Van Brederodestraat, Zwammerdam — A2 Van Brederodestraat ZWAMMD Directe inzet 16164",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-van-brederodestraat-zwammerdam-ad5hzb",
+      "date": "2027-01-02T01:45:33+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Spoedrit ambulance · Hugo de Vriesstraat 1431, Aalsmeer",
       "description": "Spoedrit ambulance · Hugo de Vriesstraat 1431, Aalsmeer — A1 13176 Hugo de Vriesstraat 1431 Aalsmeer 416",
@@ -1362,14 +1370,6 @@
       "description": "Brandweer-uitruk · Jan Nieuwenhuijzenstraat, Alphen aan den Rijn — P 2 BDH-10 BR buiten Jan Nieuwenhuijzenstraat Goeman Borgesiusstraat Alphen aan den Rijn 162232",
       "link": "https://sirenes.app/incident/2027-01-01-brandweer-jan-nieuwenhuijzenstraat-alphen-aan-den-rijn-8qrf2u",
       "date": "2027-01-01T01:41:08+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
-      "title": "Spoedrit ambulance · Prins Bernhardlaan, Alphen aan den Rijn",
-      "description": "Spoedrit ambulance · Prins Bernhardlaan, Alphen aan den Rijn — A1 Prins Bernhardlaan Anna van Burenlaan ALPHRN : 16164",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-prins-bernhardlaan-alphen-aan-den-rijn-u5iai9",
-      "date": "2027-01-01T01:28:17+00:00",
       "source": "Sirenes.app",
       "city": "Alphen aan den Rijn"
     },
