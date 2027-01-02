@@ -1,14 +1,6 @@
 {
-  "updated": "2027-01-02T13:01:47.256711+00:00",
+  "updated": "2027-01-02T13:04:54.946641+00:00",
   "items": [
-    {
-      "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten achttien keer in actie gekomen in de gemeente Waddinxveen. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5193410/18-incidenten-tijdens-oud-en-nieuw-in-waddinxveen-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:56:13+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
     {
       "title": "Negen incidenten tijdens oud en nieuw in Nieuwkoop, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten negen keer in actie gekomen in de gemeente Nieuwkoop. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
@@ -22,22 +14,6 @@
       "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:28:01+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
-      "title": "20 incidenten tijdens oud en nieuw in Gouda, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten twintig keer in actie gekomen in de gemeente Gouda. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192857/20-incidenten-tijdens-oud-en-nieuw-in-gouda-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:20:19+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
-      "title": "23 incidenten tijdens oud en nieuw in Bodegraven-Reeuwijk, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten 23 keer in actie gekomen in de gemeente Bodegraven-Reeuwijk. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192853/23-incidenten-tijdens-oud-en-nieuw-in-bodegraven-reeuwijk-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:18:24+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
@@ -324,14 +300,6 @@
   ],
   "police_items": [
     {
-      "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten achttien keer in actie gekomen in de gemeente Waddinxveen. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5193410/18-incidenten-tijdens-oud-en-nieuw-in-waddinxveen-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:56:13+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
       "title": "Negen incidenten tijdens oud en nieuw in Nieuwkoop, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten negen keer in actie gekomen in de gemeente Nieuwkoop. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192871/negen-incidenten-tijdens-oud-en-nieuw-in-nieuwkoop-zo-is-jaarwisseling-verlopen",
@@ -344,22 +312,6 @@
       "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:28:01+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
-      "title": "20 incidenten tijdens oud en nieuw in Gouda, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten twintig keer in actie gekomen in de gemeente Gouda. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192857/20-incidenten-tijdens-oud-en-nieuw-in-gouda-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:20:19+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
-      "title": "23 incidenten tijdens oud en nieuw in Bodegraven-Reeuwijk, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten 23 keer in actie gekomen in de gemeente Bodegraven-Reeuwijk. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192853/23-incidenten-tijdens-oud-en-nieuw-in-bodegraven-reeuwijk-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:18:24+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
