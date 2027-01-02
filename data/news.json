@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T08:23:51.151555+00:00",
+  "updated": "2027-01-02T09:04:23.585402+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -14,14 +14,6 @@
       "description": "Tijdens oud en nieuw zijn hulpdiensten negen keer in actie gekomen in de gemeente Nieuwkoop. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192871/negen-incidenten-tijdens-oud-en-nieuw-in-nieuwkoop-zo-is-jaarwisseling-verlopen",
       "date": "2027-01-01T14:42:05+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
-      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:28:01+00:00",
       "source": "Omroep West",
       "region": "Groene Hart"
     },
@@ -340,14 +332,6 @@
       "region": "Groene Hart"
     },
     {
-      "title": "Vijf incidenten tijdens oud en nieuw in Kaag en Braassem, zo is jaarwisseling verlopen",
-      "description": "Tijdens oud en nieuw zijn hulpdiensten vijf keer in actie gekomen in de gemeente Kaag en Braassem. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
-      "link": "https://www.omroepwest.nl/misdaad/5192859/vijf-incidenten-tijdens-oud-en-nieuw-in-kaag-en-braassem-zo-is-jaarwisseling-verlopen",
-      "date": "2027-01-01T14:28:01+00:00",
-      "source": "Omroep West",
-      "region": "Groene Hart"
-    },
-    {
       "title": "20 incidenten tijdens oud en nieuw in Gouda, zo is jaarwisseling verlopen",
       "description": "Tijdens oud en nieuw zijn hulpdiensten twintig keer in actie gekomen in de gemeente Gouda. Dat heeft Veiligheidsregio Hollands Midden bekendgemaakt.",
       "link": "https://www.omroepwest.nl/misdaad/5192857/20-incidenten-tijdens-oud-en-nieuw-in-gouda-zo-is-jaarwisseling-verlopen",
@@ -445,6 +429,30 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Spoedrit ambulance · Vinkeveen",
+      "description": "Spoedrit ambulance · Vinkeveen — A1 Vinkeveen 754",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-vinkeveen-wa4yvk",
+      "date": "2027-01-02T08:47:33+00:00",
+      "source": "Sirenes.app",
+      "city": "De Ronde Venen"
+    },
+    {
+      "title": "Spoedrit ambulance · Uithoorn",
+      "description": "Spoedrit ambulance · Uithoorn — A1 Uithoorn 751",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-uithoorn-zc0li9",
+      "date": "2027-01-02T08:45:57+00:00",
+      "source": "Sirenes.app",
+      "city": "Uithoorn"
+    },
+    {
+      "title": "Spoedrit ambulance · Majella 1186, Amstelveen",
+      "description": "Spoedrit ambulance · Majella 1186, Amstelveen — A1 13175 Majella 1186 Amstelveen 499",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-majella-amstelveen-vr0cl5",
+      "date": "2027-01-02T08:43:55+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Ambulance · Hefbrug, Boskoop",
       "description": "Ambulance · Hefbrug, Boskoop — Passage Ambulance Hefbrug Boskoop",
@@ -1620,30 +1628,6 @@
       "date": "2026-12-31T16:13:42+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer",
-      "description": "Ambulance zo spoedig mogelijk · Zwarteweg 1431, Aalsmeer — A2 (VWS) 13174 Zwarteweg 1431 Aalsmeer 128730",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-zwarteweg-aalsmeer-a5fzag",
-      "date": "2026-12-31T15:35:03+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
-    },
-    {
-      "title": "Spoedrit ambulance · Poldermeesterplein 1432, Aalsmeer",
-      "description": "Spoedrit ambulance · Poldermeesterplein 1432, Aalsmeer — A1 13176 Poldermeesterplein 1432 Aalsmeer 128705",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-poldermeesterplein-aalsmeer-rjo1cj",
-      "date": "2026-12-31T14:14:42+00:00",
-      "source": "Sirenes.app",
-      "city": "Aalsmeer"
-    },
-    {
-      "title": "Brandweer-uitruk · Candelastraat, Nieuwveen",
-      "description": "Brandweer-uitruk · Candelastraat, Nieuwveen — P 2 BDH-09 BR afval Candelastraat Voltstraat Nieuwveen 162130",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-candelastraat-nieuwveen-ta956q",
-      "date": "2026-12-31T14:08:46+00:00",
-      "source": "Sirenes.app",
-      "city": "Nieuwkoop"
     }
   ],
   "sirenes_errors": [],
