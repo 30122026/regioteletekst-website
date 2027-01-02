@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:02:16.811134+00:00",
+  "updated": "2027-01-02T00:14:43.105314+00:00",
   "items": [
     {
       "title": "18 incidenten tijdens oud en nieuw in Waddinxveen, zo is jaarwisseling verlopen",
@@ -429,6 +429,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Geplande ambulancezorg · Etna 1186, Amstelveen",
+      "description": "Geplande ambulancezorg · Etna 1186, Amstelveen — B2 13220 Etna 1186 Amstelveen 409",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-etna-amstelveen-6hykob",
+      "date": "2027-01-02T00:11:14+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Amstelveen",
+      "description": "Ambulance zo spoedig mogelijk · Amstelveen — A2 13175 Laan van de Helende Meesters 1186 Amstelveen 407",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-laan-van-de-helende-meesters-amstelveen-29tewq",
+      "date": "2027-01-02T00:03:22+00:00",
+      "source": "Sirenes.app",
+      "city": "Amstelveen"
+    },
     {
       "title": "Spoedrit ambulance · Jeanne Darclaan, Amstelveen",
       "description": "Spoedrit ambulance · Jeanne Darclaan, Amstelveen — A1 13176 Jeanne d'Arclaan 1183 Amstelveen 400",
@@ -1612,22 +1628,6 @@
       "date": "2026-12-31T13:07:14+00:00",
       "source": "Sirenes.app",
       "city": "Amstelveen"
-    },
-    {
-      "title": "Geplande ambulancezorg · Van der Ghiessenstraat 1181, Amstelveen",
-      "description": "Geplande ambulancezorg · Van der Ghiessenstraat 1181, Amstelveen — B2 13211 Van der Ghiessenstraat 1181 Amstelveen 128654",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-van-der-ghiessenstraat-amstelveen-p1sask",
-      "date": "2026-12-31T12:59:39+00:00",
-      "source": "Sirenes.app",
-      "city": "Amstelveen"
-    },
-    {
-      "title": "Ambulance zo spoedig mogelijk · Vinkeveen",
-      "description": "Ambulance zo spoedig mogelijk · Vinkeveen — A2 Vinkeveen 215657",
-      "link": "https://sirenes.app/incident/2026-12-31-ambulance-vinkeveen-l5upkz",
-      "date": "2026-12-31T12:56:57+00:00",
-      "source": "Sirenes.app",
-      "city": "De Ronde Venen"
     }
   ],
   "sirenes_errors": [],
