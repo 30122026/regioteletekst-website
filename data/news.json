@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:09:40.872857+00:00",
+  "updated": "2027-01-02T13:13:20.764671+00:00",
   "items": [
     {
       "title": "Negen incidenten tijdens oud en nieuw in Nieuwkoop, zo is jaarwisseling verlopen",
@@ -397,6 +397,22 @@
     }
   ],
   "sirenes_items": [
+    {
+      "title": "Ambulance zo spoedig mogelijk · Oudendijk, Woubrugge",
+      "description": "Ambulance zo spoedig mogelijk · Oudendijk, Woubrugge — A2 Sporthal Oudendijk Bateweg WOUBRG : 16370",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-oudendijk-woubrugge-0th05j",
+      "date": "2027-01-02T13:12:41+00:00",
+      "source": "Sirenes.app",
+      "city": "Kaag en Braassem"
+    },
+    {
+      "title": "Ambulance zo spoedig mogelijk · Vliestroom, Alphen aan den Rijn",
+      "description": "Ambulance zo spoedig mogelijk · Vliestroom, Alphen aan den Rijn — A2 Vliestroom ALPHRN : 16163",
+      "link": "https://sirenes.app/incident/2027-01-02-ambulance-vliestroom-alphen-aan-den-rijn-upswe4",
+      "date": "2027-01-02T13:11:37+00:00",
+      "source": "Sirenes.app",
+      "city": "Alphen aan den Rijn"
+    },
     {
       "title": "Brandweer met spoed · Ophelialaan, Aalsmeer",
       "description": "Brandweer met spoed · Ophelialaan, Aalsmeer — P 1 BAD-02 BR woning (schoorsteen) Ophelialaan Aalsmeer 124250 135231 135232",
@@ -1446,14 +1462,6 @@
       "city": "Alphen aan den Rijn"
     },
     {
-      "title": "Spoedrit ambulance · Meteoorlaan, Alphen aan den Rijn",
-      "description": "Spoedrit ambulance · Meteoorlaan, Alphen aan den Rijn — A1 AZLDP (14) HAP De LIMES (Alphen) Meteoorlaan ALPHRN : 16165",
-      "link": "https://sirenes.app/incident/2027-01-01-ambulance-meteoorlaan-alphen-aan-den-rijn-iqjp97",
-      "date": "2027-01-01T03:53:07+00:00",
-      "source": "Sirenes.app",
-      "city": "Alphen aan den Rijn"
-    },
-    {
       "title": "Spoedrit ambulance · Westwijkstraat 1187, Amstelveen",
       "description": "Spoedrit ambulance · Westwijkstraat 1187, Amstelveen — A1 (DIA) 13177 Westwijkstraat 1187 Amstelveen 108",
       "link": "https://sirenes.app/incident/2027-01-01-ambulance-westwijkstraat-amstelveen-k7enwc",
@@ -1588,14 +1596,6 @@
       "date": "2026-12-31T23:59:37+00:00",
       "source": "Sirenes.app",
       "city": "Aalsmeer"
-    },
-    {
-      "title": "Brandweer-uitruk · Sportpad, Roelofarendsveen",
-      "description": "Brandweer-uitruk · Sportpad, Roelofarendsveen — P 2 BDH-16 BR buiten RKSV D.O.S.R. Sportpad Roelofarendsveen 162031",
-      "link": "https://sirenes.app/incident/2026-12-31-brandweer-sportpad-roelofarendsveen-vfx55q",
-      "date": "2026-12-31T23:53:24+00:00",
-      "source": "Sirenes.app",
-      "city": "Kaag en Braassem"
     }
   ],
   "sirenes_errors": [],
